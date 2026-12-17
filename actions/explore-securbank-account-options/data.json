@@ -1,0 +1,30 @@
+[
+  {
+    "id": "explore-account-options-1",
+    "name": "Investment Account",
+    "description": "Invest today, secure tomorrow.",
+    "features": [
+      "Diversification: Spread risk across various assets.",
+      "Compounded Growth: Maximize returns over time.",
+      "Tax Benefits: Enjoy potential tax savings.",
+      "Liquidity: Easy access to funds when needed.",
+      "Professional Management: Expert portfolio guidance.",
+      "Retirement Planning: Secure your financial future."
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_10fae3dfa73b58b0b073189e6d27643a6a3cb309c.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/accounts"
+  },
+  {
+    "id": "explore-account-options-2",
+    "name": "High-yield accounts",
+    "description": "Build a Strong Foundation. Our high-yield accounts offer great returns and special bonuses, ensuring your family's financial stability and growth.",
+    "features": [
+      "Great returns",
+      "Special bonuses"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_19ff4d30e8cb30c1fbde806798196dabe4f7cb614.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/accounts"
+  }
+]
