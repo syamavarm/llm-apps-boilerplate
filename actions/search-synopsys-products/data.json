@@ -1,0 +1,381 @@
+[
+  {
+    "id": "synopsys-products-1",
+    "name": "Fusion Compiler",
+    "description": "Fusion Compiler features a unique RTL-to-GDSII architecture that enables customers to reimagine what is possible from their designs and take the fast path to achieving maximum differentiation. It delivers superior levels of power, performance and area out-of-the-box, along with industry-best turnaround time.",
+    "features": [
+      "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+      "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+      "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/fusion-compiler-hero?qlt=82&ts=1762538930389&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler.html",
+    "product_id": "fusion-compiler",
+    "portfolio_area": "Design",
+    "category": "Physical Implementation",
+    "product_family": null,
+    "purpose": "Synthesis & Implementation"
+  },
+  {
+    "id": "synopsys-products-2",
+    "name": "Synopsys IC Compiler II",
+    "description": "Synopsys IC Compiler™ II is the industry leading place and route solution that delivers best-in-class quality-of-results (QoR) for next generation designs across all market verticals and process technologies, while enabling unprecedented productivity.",
+    "features": [
+      "Best-in-class QoR: Efficient engines, ML tech & parallel optimization tackle PPA & TTM pressures for top designs",
+      "Rapid Advanced Nodes: Top foundry certification & support for rapid adoption of new advanced nodes",
+      "Golden Signoff: Native signoff timing, extraction & power analysis accelerate design closure"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/ic-compiler-ii-hero-banner?qlt=82&ts=1762557960870&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/ic-compiler.html",
+    "product_id": "ic-compiler",
+    "portfolio_area": "Design",
+    "category": "Physical Implementation",
+    "product_family": null,
+    "purpose": "The Leader in Place and Route"
+  },
+  {
+    "id": "synopsys-products-3",
+    "name": "Synopsys Design Compiler NXT",
+    "description": "Synopsys Design Compiler® NXT is the latest innovation in the Synopsys Design Compiler family of RTL Synthesis products, extending the market-leading synthesis position of Synopsys Design Compiler Graphical.",
+    "features": [
+      "2X Faster Runtime: New optimization & intelligent multi-threading technologies for better scalability.",
+      "Improved QoR: 12% lower power & 10% smaller area with advanced optimizations & CCD technology.",
+      "Cloud-Ready: Synopsys Cloud Digital Instance provides pre-configured, simplified, automated synthesis flows."
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/design-compiler-nxt?qlt=82&ts=1762557538305&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/design-compiler-nxt.html",
+    "product_id": "design-compiler-nxt",
+    "portfolio_area": "Design",
+    "category": "RTL Design and Synthesis",
+    "product_family": "Design Compiler",
+    "purpose": "Next-Gen RTL Synthesis"
+  },
+  {
+    "id": "synopsys-products-4",
+    "name": "PrimeTime Static Timing Analysis",
+    "description": "As the industry's trusted golden signoff solution, PrimeTime provides comprehensive timing, signal integrity, power, and variation-aware analysis while incorporating real-world physics effects directly into timing signoff.",
+    "features": [
+      "Fast & Memory-Efficient: Offers rapid, memory-efficient computing using scalar, distributed and multicore processing",
+      "Golden Signoff Solution: Provides a reliable signoff for timing, signal integrity, power, variations and multiphysics effects",
+      "Scalable & Distributed Analysis: Handles large chip designs with distributed, scalable analysis architecture"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/signoff-product-fig6?qlt=82&ts=1728943144859&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/signoff/primetime.html",
+    "product_id": "primetime",
+    "portfolio_area": "Design",
+    "category": "Signoff",
+    "product_family": "PrimeTime Suite",
+    "purpose": "Design Signoff"
+  },
+  {
+    "id": "synopsys-products-5",
+    "name": "VCS: Functional Verification Solution",
+    "description": "The Synopsys VCS® functional verification solution is the primary verification solution used by a majority of the world’s top semiconductor companies. VCS provides the industry’s highest performance simulation and constraint solver engines.",
+    "features": [
+      "Industry-Leading Performance & Capacity",
+      "Advanced Simulation Technologies",
+      "Planning, Coverage & Execution Management Native Integration"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/vcs-diagram?qlt=82&ts=1795120532238&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/simulation/vcs.html",
+    "product_id": "vcs",
+    "portfolio_area": "Verification Family",
+    "category": "Simulation",
+    "product_family": null,
+    "purpose": "Logic Simulation"
+  },
+  {
+    "id": "synopsys-products-6",
+    "name": "Verdi",
+    "description": "The Verdi® debug and verification management platform is an all-encompassing solution designed to streamline and enhance your design entry, debug and verification management.",
+    "features": [
+      "Decrease Debug Turnaround Time: On-the-fly development checks and AI-driven failure analysis",
+      "Increase Regression Throughput: Complete verification management system",
+      "Debug Third-Party Tool Results: Well-established ecosystem based on the ubiquitous FSDB database",
+      "Accommodate Future Needs: Extensible with standard and user-definable apps"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/verification/debug/verdi.html",
+    "product_id": "verdi",
+    "portfolio_area": "Verification Family",
+    "category": "Debug & Verification Management",
+    "product_family": null,
+    "purpose": "Innovative debug and verification management platform"
+  },
+  {
+    "id": "synopsys-products-7",
+    "name": "VC Formal",
+    "description": "Leveraging the latest formal technologies and Machine Learning techniques, Synopsys VC Formal™ has the capacity, speed and flexibility to exhaustively verify some of the most complex SoC designs, find deep corner-case design bugs, and achieve formal signoff.",
+    "features": [
+      "Deliver Highest Performance: Formal engines & ML orchestrations find more bugs & achieve more proofs on larger designs",
+      "Enable Formal Signoff: Exhaustive formal analysis catches corner-case bugs & enables signoff for control & datapath",
+      "Ease Formal Adoption: Easy-to-use formal apps, VCS/Verdi integration, and consulting services reduce adoption effort"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/vc-formal-app-fig1?qlt=82&ts=1681242877408&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/static-and-formal-verification/vc-formal.html",
+    "product_id": "vc-formal",
+    "portfolio_area": "Verification Family",
+    "category": "Static & Formal Verification",
+    "product_family": null,
+    "purpose": "Formal Verification Solution"
+  },
+  {
+    "id": "synopsys-products-8",
+    "name": "ZeBu Emulation",
+    "description": "Synopsys software-defined ZeBu® emulation systems deliver the performance needed to make verification teams and software developers working on the most advanced chips successful. ZeBu emulation systems are modular, allowing users to deploy the capacity needed in a scalable and easily extensible fashion.",
+    "features": [
+      "ZeBu Server 5",
+      "ZeBu-200",
+      "ZeBu EP"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/emulation-hero-verification?qlt=82&ts=1762539677475&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/emulation.html",
+    "product_id": "emulation",
+    "portfolio_area": "Verification Family",
+    "category": "Emulation & Prototyping",
+    "product_family": "ZeBu",
+    "purpose": "IC Emulation"
+  },
+  {
+    "id": "synopsys-products-9",
+    "name": "HAPS Pre-Silicon Prototyping",
+    "description": "Synopsys software-defined HAPS® prototyping systems accelerate software development, hardware verification, and system validation for everything from IP blocks to complete SoCs.",
+    "features": [
+      "HAPS-200",
+      "HAPS-100",
+      "Hardware-assisted Test Solutions",
+      "HAV Interface Solutions"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/prototyping-hero-verification?qlt=82&ts=1762539578798&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/prototyping.html",
+    "product_id": "prototyping",
+    "portfolio_area": "Verification Family",
+    "category": "Emulation & Prototyping",
+    "product_family": "HAPS",
+    "purpose": "IC Prototyping"
+  },
+  {
+    "id": "synopsys-products-10",
+    "name": "Custom Compiler",
+    "description": "Synopsys Custom Compiler™, enabled with Synopsys Multiphysics Fusion™ capabilities, is a modern design environment for full-custom analog, custom digital, RF, and mixed-signal IC design.",
+    "features": [
+      "Mixed-signal design entry, design debug, simulation management, analysis, and reporting",
+      "Visually assisted layout automation that delivers 2-10X higher productivity, especially for advanced-node FinFET designs",
+      "Built-in verification capabilities, including design rule checking, electromigration analysis, and parasitic extraction",
+      "Integrated multiphysics HFSS-IC analysis"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/custom-design-platform/custom-compiler.html",
+    "product_id": "custom-compiler",
+    "portfolio_area": "Design",
+    "category": "Custom Design Family",
+    "product_family": "Synopsys Custom Design Family",
+    "purpose": "Analog & Custom IC Design"
+  },
+  {
+    "id": "synopsys-products-11",
+    "name": "PrimeSim HSPICE",
+    "description": "PrimeSim HSPICE is the industry’s ‘gold standard’ for accurate circuit simulation and offers foundry-certified MOS device models with state-of-the-art simulation and analysis algorithms.",
+    "features": [
+      "Foundry-certified MOS device models",
+      "State-of-the-art simulation and analysis algorithms",
+      "Seamlessly integrated with and empowered by other simulation engines in the PrimeSim continuum"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-hspice.html",
+    "product_id": "primesim-hspice",
+    "portfolio_area": "Design",
+    "category": "AMS Simulation",
+    "product_family": "PrimeSim",
+    "purpose": "The Gold Standard for Accurate Circuit Simulation"
+  },
+  {
+    "id": "synopsys-products-12",
+    "name": "3DIC Compiler",
+    "description": "The Synopsys 3DIC Compiler platform enables efficient multi-die/advanced package co-design and optimization for 2.5D and 3D multi-die designs.",
+    "features": [
+      "Seamless, in-design, signoff-quality multiphysics solvers for thermal, power integrity, signal integrity, and stress analysis, enabled by Synopsys Multiphysics Fusion capabilities",
+      "Automated high-speed die-to-die routing for UCIe and HBM improves efficiency, signal integrity, and scalability.",
+      "Support for a wide range of advanced packaging technologies, including interposer-based designs, silicon interposer, organic interposer, LSI bridge, fanout, and system-on-wafer, provides flexibility.",
+      "Support for major foundries including TSMC, Samsung, Intel Foundry, GlobalFoundries, Rapidus, and UMC.",
+      "Integration with silicon-proven Synopsys IP streamlines implementation and IP integration.",
+      "Combination of 3DIC Compiler, Synopsys TestMAX and Silicon Lifecycle Management solutions enables test, repair, & analytics functions."
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/3dic-compiler-fig1-1?qlt=82&ts=1759774074176&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/3dic-design.html",
+    "product_id": "3dic-design",
+    "portfolio_area": "Design",
+    "category": null,
+    "product_family": null,
+    "purpose": "Multi-die Design"
+  },
+  {
+    "id": "synopsys-products-13",
+    "name": "TestMAX ATPG",
+    "description": "Synopsys TestMAX™ ATPG is Synopsys’ state-of-the-art pattern generation solution that enables design teams to meet their test quality and cost goals with unprecedented speed.",
+    "features": [
+      "Generates high-coverage test patterns in hours instead of days",
+      "Lowers test time and cost with fewer patterns than existing solutions",
+      "Enables highly efficient utilization of hardware resources for ATPG",
+      "Ensures easy, risk-free deployment into design and test flows"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/test-automation/testmax-atpg.html",
+    "product_id": "testmax-atpg",
+    "portfolio_area": "Design",
+    "category": "Test Automation",
+    "product_family": "TestMAX",
+    "purpose": "Advanced Pattern Generation"
+  },
+  {
+    "id": "synopsys-products-14",
+    "name": "Synopsys PCIe IP Solutions",
+    "description": "The complete PCIe IP solution, including silicon-proven PHYs, digital controllers, Integrity and Data Encryption (IDE) Security IP, and Verification IP, combined with Synopsys’ expert engineering support provides designers a low-risk path to silicon success.",
+    "features": [
+      "First Pass Success: With pre-verified, field-proven PCIe IP solutions",
+      "Ecosystem Interoperability: Ensure ecosystem interoperability with standards-compliant IP",
+      "Data Security: Provide data confidentiality, integrity and replay protection against attacks",
+      "Verification Acceleration: Closure from Subsystem to SoC setups with SoC Verification Kits"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip/pci-express.html",
+    "product_id": "pci-express",
+    "portfolio_area": "Synopsys IP",
+    "category": "Interface IP",
+    "product_family": "PCI Express",
+    "purpose": "Enabling Low Latency and Secure Data Transfers"
+  },
+  {
+    "id": "synopsys-products-15",
+    "name": "Synopsys CXL IP Solutions",
+    "description": "Synopsys CXL IP gets you there faster with a complete, silicon-proven solution spanning CXL 4.0, 3.x, 2.0, and 1.x — backed by the industry's most proven PCIe foundation, with 25+ years of PCIe leadership and thousands of PCIe design wins behind every link.",
+    "features": [
+      "Break the Memory Wall: Pool 100+ TB of coherent memory across your rack.",
+      "Secure Every Link: Integrated IDE with zero-cycle latency overhead.",
+      "Scale Bandwidth for AI: Up to 128 GT/s with no added latency vs. prior generations.",
+      "De-risk Your SoC: Silicon-proven, first-pass ready."
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/cxl-4-0-launch-image-3-1200x675?qlt=82&ts=1784277518401&$responsive$&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip/cxl.html",
+    "product_id": "cxl",
+    "portfolio_area": "Synopsys IP",
+    "category": "Interface IP",
+    "product_family": "CXL",
+    "purpose": null
+  },
+  {
+    "id": "synopsys-products-16",
+    "name": "Synopsys DDR IP Solutions",
+    "description": "Synopsys offers a complete system-level memory interface IP portfolio for SoCs requiring an interface to one or a range of high-performance DDR5 (MRDIMM and RDIMM), DDR4, DDR3/3L, DDR2, LPDDR6, LPDDR5X/5, LPDDR4/4X, LPDDR3, LPDDR2, HBM3, and HBM2E/HBM2 SDRAMs or memory modules (DIMMs).",
+    "features": [
+      "Optimized for high data bandwidth, low power and enhanced signaling features",
+      "Scalable digital controllers with Inline Memory Encryption (IME) Security Module",
+      "Integrated hard macro or configurable PHY delivering memory system performance of up to 14.4Gbps",
+      "Verification IP",
+      "Synopsys DDR PHY Compiler for determining the area and power of a customer-specific configuration"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip/ddr.html",
+    "product_id": "ddr",
+    "portfolio_area": "Synopsys IP",
+    "category": "Interface IP",
+    "product_family": "DDR",
+    "purpose": null
+  },
+  {
+    "id": "synopsys-products-17",
+    "name": "Synopsys Die-to-Die IP Solutions",
+    "description": "Synopsys enables multi-die designs with a comprehensive die-to-die IP solution that includes Universal Chiplet Interconnect Express (UCIe) and 112G XSR controller, PHY, and verification IP.",
+    "features": [
+      "UCIe PHY operating at up to 64Gbps",
+      "Maximum die-edge and power efficiency, low latency, and support for standard and advanced packaging technologies",
+      "Compliant with the latest UCIe specification",
+      "UCIe controller enables an ultra-low latency link between dies",
+      "112G XSR IP leverages high-speed SerDes technology for extra short reach links",
+      "XSR controller includes a highly optimized FEC for a reliable, low latency link between dies"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip/die-to-die.html",
+    "product_id": "die-to-die",
+    "portfolio_area": "Synopsys IP",
+    "category": "Interface IP",
+    "product_family": "Die-to-Die",
+    "purpose": null
+  },
+  {
+    "id": "synopsys-products-18",
+    "name": "Synopsys Ethernet IP Solutions",
+    "description": "To meet the quality, high-performance, and security demands of Ethernet SoCs, Synopsys delivers a complete IP solution consisting of configurable MAC & PCS controllers and silicon-proven 1G to 224G PHYs, MACsec security modules, verification IP, and Interface IP Subsystems.",
+    "features": [
+      "Achieve First-Pass Silicon Success for Up to 1.6T Ethernet SoCs",
+      "Protect Data Over Ethernet Interfaces with Different MACsec Security Modules",
+      "Ensure Compliance and Successful Ecosystem Interoperability",
+      "Accelerate Project Timelines with Interface IP Subsystems and SoC Verification Kits"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/1-6t-hero-banner?qlt=82&ts=1764020478841&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip/ethernet.html",
+    "product_id": "ethernet",
+    "portfolio_area": "Synopsys IP",
+    "category": "Interface IP",
+    "product_family": "Ethernet",
+    "purpose": "Enabling Fast and Secure Ethernet for Advanced SoCs"
+  },
+  {
+    "id": "synopsys-products-19",
+    "name": "Synopsys USB IP Solutions",
+    "description": "Synopsys USB IP solutions provide a complete portfolio of high-quality USB digital controller, PHY, Verification IP, IP Subsystems, and IP Prototyping Kits to help system-on-chip (SoC) designers build USB-IF compliant products and ensure interoperability with over 4 billion USB-enabled products in the market, including products with USB Type-C connectivity.",
+    "features": [
+      "USB digital controller",
+      "PHY",
+      "Verification IP",
+      "IP Subsystems",
+      "IP Prototyping Kits",
+      "Lowers integration risk, helps projects tape out on schedule and support first-silicon success"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/sg-usb4-block-diagram?qlt=82&ts=1771875507060&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip/usb.html",
+    "product_id": "usb",
+    "portfolio_area": "Synopsys IP",
+    "category": "Interface IP",
+    "product_family": "USB",
+    "purpose": null
+  },
+  {
+    "id": "synopsys-products-20",
+    "name": "Synopsys tRoot Hardware Security Modules",
+    "description": "The Synopsys tRoot™ Hardware Security Modules (HSMs) offer silicon-proven, self-contained security solutions IP with Root of Trust for SoCs targeting a wide range of applications, including consumer/IoT, industrial control, networking, physical AI/automotive, media and mobile devices.",
+    "features": [
+      "The flexible tRoot Fx HSMs with programmable root of trust include fully programmable and highly configurable solutions that enable designers to tune the HSM to their exact requirements.",
+      "The pre-built tRoot Vx HSMs offer a defined security boundary for a complete, drop-in security solution.",
+      "The pre-verified tRoot HSM for Automotive adds hardware safety mechanisms for protection against permanent, transient and latent faults to its secure system.",
+      "Synopsys tRoot HSM is certified by TUV-SGS as ISO-26262 ASIL-B compliant."
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/security-ip/root-of-trust.html",
+    "product_id": "root-of-trust",
+    "portfolio_area": "Synopsys IP",
+    "category": "Security IP",
+    "product_family": "tRoot",
+    "purpose": "Deeply Embedded Security for Critical Applications"
+  }
+]
