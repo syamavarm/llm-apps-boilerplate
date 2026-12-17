@@ -1,0 +1,17 @@
+[
+  {
+    "id": "explain-vehicle-insurance-1",
+    "name": "Vehicle Insurance",
+    "description": "Enjoy complete and hassle-free coverage.",
+    "features": [
+      "Zero Dep Coverage Available",
+      "Online Purchases & renewals at competitive rates",
+      "Cashless claim settlement",
+      "Avail 24x7 Roadside Assistance with your Car Insurance Policy"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_1c22d918cc754efc0484e5ba5bcffcfd21f31aeb3.jpeg?width=750&format=jpeg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/insurance",
+    "apply_url": "https://www.securbankdemo.com/insurance/form"
+  }
+]
