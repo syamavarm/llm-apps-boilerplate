@@ -1,0 +1,15 @@
+[
+  {
+    "id": "estimate-mortgage-scenario-1",
+    "name": "Tailor-Made Mortgage Quote",
+    "description": "Home loans made personal. With a range of flexible loans at competitive interest rates, plus helpful calculators, tools and guides, we can help you find the best home loan for you.",
+    "features": [
+      "Home loans made personal",
+      "Flexible loans at competitive interest rates",
+      "Helpful calculators, tools and guides"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_19a6ae5fef014bd9efb0e85976cd863c9e5d5b2ba.jpeg?width=750&format=jpeg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/loans"
+  }
+]
