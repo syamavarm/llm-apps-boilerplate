@@ -1,0 +1,38 @@
+[
+  {
+    "id": "prepare-mortgage-quote-1",
+    "name": "Tailor-Made Mortgage Quote",
+    "description": "We Made it Simple. Home loans made personal.",
+    "features": [
+      "Home loans made personal"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_19a6ae5fef014bd9efb0e85976cd863c9e5d5b2ba.jpeg?width=750&format=jpeg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/loans",
+    "quote_link_url": "https://www.securbankdemo.com/loans/form"
+  },
+  {
+    "id": "prepare-mortgage-quote-2",
+    "name": "Mortgage Loans",
+    "description": "Get a SecurBank new mortgage offer to buy the home you dream of. Write down your email to get our special offer!",
+    "features": [],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_17ef831417d99c30cd6aebb7a279c8ac4dea83097.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/loans",
+    "quote_link_url": null
+  },
+  {
+    "id": "prepare-mortgage-quote-3",
+    "name": "We made it simple",
+    "description": "100% online application. Flexible terms based on your needs. No hidden fees. The best rate is waiting.",
+    "features": [
+      "100% online application",
+      "Flexible terms based on your needs",
+      "No hidden fees"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_18b073f78bff83bc21df5fbba24485c0d512d7304.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/",
+    "quote_link_url": null
+  }
+]
