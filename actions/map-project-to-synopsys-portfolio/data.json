@@ -1,0 +1,370 @@
+[
+  {
+    "id": "map-project-to-synopsys-portfolio-1",
+    "name": "Multi-Die Design",
+    "description": "Synopsys multi-die solutions combine EDA tools and IP to accelerate architecture exploration, die-to-die connectivity, co-design, and system validation.",
+    "features": [
+      "Early Architecture Exploration",
+      "Software Development, Verification and Validation",
+      "Design Implementation",
+      "Silicon IP",
+      "Manufacturing & Reliability"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/solutions/multi-die-design.html",
+    "portfolio_category": "Technology solution",
+    "nav_tagline": null
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-2",
+    "name": "Electronics Digital Twins",
+    "description": "An Electronics Digital Twin (eDT) is a virtual representation of an electronic system. eDTs enable engineers to “shift left” and accelerate design, verification, and software development throughout the product lifecycle.",
+    "features": [
+      "Synopsys’ leading virtualization and AI technologies",
+      "System composition using the open-source SIL Kit by Vector and Synopsys",
+      "A broad set of pre-integrated ecosystem partner technologies",
+      "Comprehensive user management, analytics, and workflow creation",
+      "User interfaces, applications, and APIs to integrate with customer infrastructure",
+      "Flexible compute options in cloud-based environments"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/edt-banners-03",
+    "source_url": "https://www.synopsys.com/solutions/electronics-digital-twin.html",
+    "portfolio_category": "Technology solution",
+    "nav_tagline": null
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-3",
+    "name": "Multiphysics Fusion",
+    "description": "Synopsys Multiphysics Fusion solutions integrating electrical, thermal, and electromagnetic analysis for earlier insight and faster signoff.",
+    "features": [
+      "Multiphysics Fusion Timing Signoff",
+      "Multiphysics Fusion Design Closure",
+      "Multiphysics Fusion for Multi Die Design",
+      "Multiphysics Fusion for Analog"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/multiphysics-fusion-homepage-banner",
+    "source_url": "https://www.synopsys.com/solutions/multiphysics-fusion.html",
+    "portfolio_category": "Technology solution",
+    "nav_tagline": "3DIC Package Analysis"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-4",
+    "name": "Automotive",
+    "description": "Synopsys empowers OEMs and Tier 1s with silicon-to-systems solutions for software-defined vehicles, validation, and lifecycle management.",
+    "features": [
+      "Hardware/software co-design to meet E/E, ECU, and SoC architecture requirements",
+      "Automotive-grade IP",
+      "Virtual prototyping",
+      "Design and verification",
+      "Silicon lifecycle management"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/solutions/automotive.html",
+    "portfolio_category": "Industry solution",
+    "nav_tagline": null
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-5",
+    "name": "AI Infrastructure",
+    "description": "Wherever you are in your AI chip development journey, trust Synopsys to help you achieve first-pass silicon success.",
+    "features": [
+      "Architecture Exploration",
+      "Software",
+      "Silicon Front & Back-End",
+      "Package",
+      "Security",
+      "Silicon Lifecycle Management"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/ai-chips-journey-aem-1",
+    "source_url": "https://www.synopsys.com/ai/ai-chip-development.html",
+    "portfolio_category": "Industry solution",
+    "nav_tagline": null
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-6",
+    "name": "Physical AI",
+    "description": "Physical AI embeds intelligence into machines that sense, interpret, decide, and act in the physical world. Synopsys delivers trusted simulation, digital twins, and validation.",
+    "features": [
+      "Validate intelligent systems with trusted simulation and digital twins",
+      "Train, test, and validate intelligent systems before deployment"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/physical-ai-1200x675",
+    "source_url": "https://www.synopsys.com/ai/physical-ai.html",
+    "portfolio_category": "Industry solution",
+    "nav_tagline": null
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-7",
+    "name": "Agentic AI",
+    "description": "Explore Synopsys AgentEngineer™ solutions, domain-specific AI agents for autonomous verification, implementation, and more across silicon to systems.",
+    "features": [
+      "Verification AgentEngineer™",
+      "Implementation AgentEngineer™",
+      "AMS AgentEngineer™",
+      "Manufacturing AgentEngineer™",
+      "EMC AgentEngineer™",
+      "Meshing AgentEngineer™",
+      "Blaze AgentEngineer™",
+      "Customer & Third-party Agents"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/synopsys-agantic-ai-home-diagram",
+    "source_url": "https://www.synopsys.com/ai/agentic-ai.html",
+    "portfolio_category": "Synopsys.ai",
+    "nav_tagline": "Multi-Agent Workflows"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-8",
+    "name": "Fusion Compiler",
+    "description": "Fusion Compiler features a unique RTL-to-GDSII architecture that enables customers to reimagine what is possible from their designs and take the fast path to achieving maximum differentiation.",
+    "features": [
+      "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+      "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+      "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/Fusion-Compiler-Adaptive-Hyperconvergent-Flow-infographic-v6",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler.html",
+    "portfolio_category": "EDA",
+    "nav_tagline": "Synthesis & Implementation"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-9",
+    "name": "Custom Compiler",
+    "description": "Synopsys Custom Compiler™ is a modern design environment for full-custom analog, custom digital, RF, and mixed-signal IC design.",
+    "features": [
+      "Mixed-signal design entry",
+      "Design debug",
+      "Simulation management",
+      "Analysis and reporting",
+      "Visually assisted layout automation",
+      "Built-in design rule checking, electromigration analysis, and parasitic extraction"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/custom-design-platform/custom-compiler.html",
+    "portfolio_category": "EDA",
+    "nav_tagline": "Analog & Custom IC Design"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-10",
+    "name": "3DIC Compiler",
+    "description": "Discover Synopsys 3DIC Compiler for efficient 2.5D and 3D multi-die designs. Achieve unmatched scalability, high productivity, and golden signoff.",
+    "features": [
+      "In-design, signoff-quality multiphysics solvers for thermal, power integrity, signal integrity, and stress analysis",
+      "Automated high-speed die-to-die routing for UCIe and HBM",
+      "Feasibility exploration, partitioning, prototyping, and floorplanning"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/3dic-compiler-fig1-1",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/3dic-design.html",
+    "portfolio_category": "EDA",
+    "nav_tagline": "Multi-die Design"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-11",
+    "name": "PrimeTime",
+    "description": "PrimeTime Static timing analysis provides full chip timing with signal integrity, advance node accuracy and ECO guidance.",
+    "features": [
+      "Timing, signal integrity, power, and variation-aware analysis",
+      "IR-aware, thermal-aware, and stress-aware analysis",
+      "Distributed multi-scenario analysis for advanced SoC and multi-die designs"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/signoff-product-fig6",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/signoff/primetime.html",
+    "portfolio_category": "EDA",
+    "nav_tagline": "Design Signoff"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-12",
+    "name": "VCS",
+    "description": "Discover Synopsys VCS for advanced functional verification with industry-leading performance, multicore parallelism, and comprehensive coverage analysis.",
+    "features": [
+      "HyperSim multicore simulation",
+      "Synopsys Design Constraints (SDC) Verification",
+      "Intelligent Coverage Optimization (ICO)",
+      "Dynamic Performance Optimization (DPO)",
+      "Dynamic Test Loading (DTL)"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/vcs-diagram",
+    "source_url": "https://www.synopsys.com/verification/simulation/vcs.html",
+    "portfolio_category": "EDA",
+    "nav_tagline": "Logic Simulation"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-13",
+    "name": "ZeBu",
+    "description": "Synopsys ZeBu Server delivers the industry's lowest total cost of ownership with lower power consumption and half the datacenter footprint.",
+    "features": [
+      "The industry's fastest emulation systems",
+      "Modular, scalable capacity"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/emulation.html",
+    "portfolio_category": "System",
+    "nav_tagline": "IC Emulation"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-14",
+    "name": "HAPS",
+    "description": "The Synopsys HAPS® prototyping solution accelerates software development, hardware verification, and system validation for IP blocks to complete SoCs.",
+    "features": [
+      "The industry's fastest prototyping system",
+      "HAPS-200",
+      "HAPS-100"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/prototyping.html",
+    "portfolio_category": "System",
+    "nav_tagline": "IC Prototyping"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-15",
+    "name": "Virtualizer",
+    "description": "Synopsys Virtualizer™ is a tool suite that enables the creation of virtual prototypes of target hardware allowing developers to develop, test, and debug unmodified software binaries.",
+    "features": [
+      "Create Virtual Prototypes of Target Hardware",
+      "Virtualizer Development Kit (VDK)"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/verification/virtual-prototyping/virtualizer.html",
+    "portfolio_category": "System",
+    "nav_tagline": "Virtual Prototyping"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-16",
+    "name": "HFSS",
+    "description": "Ansys HFSS 3D electromagnetic simulation software for designing and simulating high-frequency electronic products such as antennas, PCBs, IC packages, etc.",
+    "features": [
+      "Signoff-Grade Accuracy",
+      "Silicon-to-System Scale",
+      "Connected Multiphysics Workflows",
+      "Fully Coupled EM System Solver",
+      "Automatic Adaptive Meshing",
+      "Encrypted Design Sharing"
+    ],
+    "price": null,
+    "image_url": "https://images.ansys.com/is/image/ansys/product-electronics-hfss-dronepackage",
+    "source_url": "https://ansys.synopsys.com/products/electronics/ansys-hfss",
+    "portfolio_category": "System",
+    "nav_tagline": "EM Analysis"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-17",
+    "name": "Icepak",
+    "description": "Ansys Icepak simulates electronics cooling strategies and overall electronic dynamic thermal management for IC packages, PCB and electronic assemblies.",
+    "features": [
+      "High-Fidelity Accuracy Everywhere",
+      "Fast, Robust Meshing",
+      "Iterative Thermal Reliability",
+      "Multi-Scale, Multiphysics Insight"
+    ],
+    "price": null,
+    "image_url": "https://images.ansys.com/is/image/ansys/product-electronics-icepak-bluechip",
+    "source_url": "https://ansys.synopsys.com/products/electronics/ansys-icepak",
+    "portfolio_category": "System",
+    "nav_tagline": "Thermal Analysis"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-18",
+    "name": "Interface IP",
+    "description": "Synopsys IP offers a portfolio of interface IP such as Ethernet, USB, PCIe, DDR, HBM, CXL, HDMI, MIPI, and Die-to-Die UCIe and USR/XSR for SoC design.",
+    "features": [
+      "PCI Express",
+      "CXL",
+      "UALink",
+      "USB",
+      "Ethernet",
+      "DDR",
+      "HBM",
+      "Die-to-Die",
+      "CCIX",
+      "MIPI",
+      "HDMI"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip.html",
+    "portfolio_category": "IP",
+    "nav_tagline": "PCIe, DDR, MIPI, USB..."
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-19",
+    "name": "Foundation IP",
+    "description": "Synopsys silicon-proven Foundation IP broad portfolio: embedded memory compilers, specialty compilers, standard cells, NVM, IO libraries, and PVT sensors.",
+    "features": [
+      "Embedded Memories",
+      "Logic Libraries",
+      "IOs",
+      "NVM",
+      "PVT Sensors"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/memories-logic-libraries.html",
+    "portfolio_category": "IP",
+    "nav_tagline": "Logic, Memory, IO..."
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-20",
+    "name": "Security IP",
+    "description": "Discover Synopsys' integrated security IP solutions for efficient silicon design, ensuring high levels of security and compliance.",
+    "features": [
+      "Root of Trust",
+      "Caliptra",
+      "PUF",
+      "Interface security modules",
+      "Cryptography/PQC",
+      "Security protocol accelerators"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/security-ip.html",
+    "portfolio_category": "IP",
+    "nav_tagline": "RoT, Crypto/PQC, PUF, I/F Sec., SPAcc"
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-21",
+    "name": "Verification IP",
+    "description": "Synopsys Verification IP supports the latest protocols and interfaces, enhancing run-time, debug, and coverage closure for SoC designs.",
+    "features": [
+      "100% Native SystemVerilog/UVM",
+      "Built-In Verification Plans & Coverage",
+      "Source Code Test Suites",
+      "Support Latest Protocol Specs"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/verification/verification-ip.html",
+    "portfolio_category": "IP",
+    "nav_tagline": "AMBA, Ethernet, MIPI..."
+  },
+  {
+    "id": "map-project-to-synopsys-portfolio-22",
+    "name": "System Solutions Design Services",
+    "description": "SDS helps customers get the most out of their SoC design resources by implementing, optimizing and deploying Synopsys tools, expertise, experience, flows, methods, and IP.",
+    "features": [
+      "SoC Design",
+      "Arm-Based Solutions",
+      "Methodology & Flow Deployment",
+      "Aerospace & Government Services",
+      "Ecosystem"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/services/design-services.html",
+    "portfolio_category": "Services",
+    "nav_tagline": null
+  }
+]
