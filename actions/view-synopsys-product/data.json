@@ -1,0 +1,1695 @@
+[
+  {
+    "id": "synopsys-products-1",
+    "name": "Fusion Compiler",
+    "description": "Fusion Compiler features a unique RTL-to-GDSII architecture that delivers superior levels of power, performance and area out-of-the-box, along with industry-best turnaround time.",
+    "features": [
+      "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+      "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+      "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/fusion-compiler-hero?qlt=82&ts=1762538930389&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler.html",
+    "product_id": "fusion-compiler",
+    "portfolio": "Design (EDA)",
+    "category": "Physical Implementation",
+    "product_family": "Synopsys Digital Design Family",
+    "summary": "Achieve Your Simply Better PPA™",
+    "capabilities": [
+      "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+      "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+      "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+    ],
+    "related_workflows": [
+      {
+        "name": "Synopsys DSO.ai",
+        "url": "https://www.synopsys.com/ai/ai-powered-eda/dso-ai.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "Fusion Compiler Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/fusion-compiler-ds.pdf"
+      },
+      {
+        "type": "Blog",
+        "title": "Using AI to Accelerate Chip Design: Dynamic, Adaptive Flows",
+        "url": "https://www.synopsys.com/blogs/chip-design/ai-chip-design-adaptive-flows.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Beyond Human Reach: Meeting Design Targets Faster With AI-Driven Optimization",
+        "url": "https://semiengineering.com/beyond-human-reach-meeting-design-targets-faster-with-ai-driven-optimization/"
+      },
+      {
+        "type": "News Release",
+        "title": "AI-designed Chips Reach Scale with First 100 Commercial Tape-outs Using Synopsys Technology",
+        "url": "https://news.synopsys.com/2023-02-07-AI-designed-Chips-Reach-Scale-with-First-100-Commercial-Tape-outs-Using-Synopsys-Technology"
+      },
+      {
+        "type": "News",
+        "title": "SiFive and Synopsys Collaborate to Accelerate SoC Design",
+        "url": "https://www.businesswire.com/news/home/20221025005151/en/SiFive-and-Synopsys-Collaborate-to-Accelerate-SoC-Design"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-2",
+    "name": "Synopsys IC Compiler II",
+    "description": "Synopsys IC Compiler II is the industry leading place and route solution that delivers best-in-class quality-of-results (QoR) for next generation designs across all market verticals and process technologies.",
+    "features": [
+      "Best-in-class QoR: Efficient engines, ML tech & parallel optimization tackle PPA & TTM pressures for top designs",
+      "Rapid Advanced Nodes: Top foundry certification & support for rapid adoption of new advanced nodes",
+      "Golden Signoff: Native signoff timing, extraction & power analysis accelerate design closure",
+      "Flat and hierarchical design planning, early design exploration, congestion aware placement and optimization, clock tree synthesis",
+      "Signoff IR drop driven optimization, PrimeTime delay calculation, exhaustive path based analysis (PBA) and signoff ECO within place and route"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/ic-compiler-ii-hero-banner?qlt=82&ts=1762557960870&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/ic-compiler.html",
+    "product_id": "ic-compiler",
+    "portfolio": "Design (EDA)",
+    "category": "Physical Implementation",
+    "product_family": "Synopsys Digital Design Family",
+    "summary": "The Leader in Place and Route",
+    "capabilities": [
+      "Best-in-class QoR: Efficient engines, ML tech & parallel optimization tackle PPA & TTM pressures for top designs",
+      "Rapid Advanced Nodes: Top foundry certification & support for rapid adoption of new advanced nodes",
+      "Golden Signoff: Native signoff timing, extraction & power analysis accelerate design closure",
+      "Flat and hierarchical design planning, early design exploration, congestion aware placement and optimization, clock tree synthesis",
+      "Signoff IR drop driven optimization, PrimeTime delay calculation, exhaustive path based analysis (PBA) and signoff ECO within place and route"
+    ],
+    "related_workflows": [
+      {
+        "name": "PrimeTime",
+        "url": "https://www.synopsys.com/implementation-and-signoff/signoff/primetime.html",
+        "product_id": "primetime"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "IC Compiler II Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/ic-compiler-ii-ds.pdf"
+      },
+      {
+        "type": "Blog",
+        "title": "Leveraging Early Power Network Analysis to Accelerate Chip Design",
+        "url": "https://www.keysight.com/us/en/products/design-engineering-software/optical-design-engineering.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Can GPUs Accelerate Digital Design Implementation?",
+        "url": "https://www.synopsys.com/blogs/chip-design/gpu-acceleration-chip-design-flow.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Neuchips Tapes Out Groundbreaking AI Accelerator",
+        "url": "https://www.synopsys.com/blogs/chip-design/create-ai-accelerator-chip-18-months-neuchips.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Advanced Design Planning in IC Compiler II",
+        "url": "https://www.synopsys.com/resources/iccii-design-planning-wp.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-3",
+    "name": "PrimeTime Static Timing Analysis",
+    "description": "The PrimeTime Suite, enabled with Synopsys Multiphysics Fusion capabilities, is the industry's trusted golden signoff solution, providing comprehensive timing, signal integrity, power, and variation-aware analysis for advanced SoC and multi-die designs.",
+    "features": [
+      "Fast & Memory-Efficient: rapid, memory-efficient computing using scalar, distributed and multicore processing",
+      "Golden Signoff Solution: reliable signoff for timing, signal integrity, power, variations and multiphysics effects",
+      "Scalable & Distributed Analysis: handles large chip designs with distributed, scalable analysis architecture",
+      "Crosstalk delay and signal integrity analysis",
+      "Parametric on-chip variation (POCV)",
+      "Hierarchical analysis",
+      "Distributed multi-scenario analysis",
+      "IR-aware, thermal-aware and stress-aware timing analysis",
+      "Aging-aware STA"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/signoff-product-fig6?qlt=82&ts=1728943144859&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/signoff/primetime.html",
+    "product_id": "primetime",
+    "portfolio": "Design (EDA)",
+    "category": "Signoff",
+    "product_family": "PrimeTime Suite",
+    "summary": "The Golden Signoff Solution",
+    "capabilities": [
+      "Fast & Memory-Efficient: rapid, memory-efficient computing using scalar, distributed and multicore processing",
+      "Golden Signoff Solution: reliable signoff for timing, signal integrity, power, variations and multiphysics effects",
+      "Scalable & Distributed Analysis: handles large chip designs with distributed, scalable analysis architecture",
+      "Crosstalk delay and signal integrity analysis",
+      "Parametric on-chip variation (POCV)",
+      "Hierarchical analysis",
+      "Distributed multi-scenario analysis",
+      "IR-aware, thermal-aware and stress-aware timing analysis",
+      "Aging-aware STA"
+    ],
+    "related_workflows": [
+      {
+        "name": "Synopsys Multiphysics Fusion",
+        "url": "https://www.synopsys.com/solutions/multiphysics-fusion.html",
+        "solution_id": "multiphysics-fusion"
+      },
+      {
+        "name": "PrimeSim HSPICE",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-hspice.html",
+        "product_id": "primesim-hspice"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "PrimeTime Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/primetime-ds.pdf"
+      },
+      {
+        "type": "Blog",
+        "title": "How to Use Python to Customize PrimeTime",
+        "url": "https://www.synopsys.com/blogs/chip-design/python-gui-builder-eda-tools.html"
+      },
+      {
+        "type": "Article",
+        "title": "STA Strategies for Fast and Efficient Signoff Performance for Multi-billion Instance Designs",
+        "url": "https://www.synopsys.com/articles/sta-strategies-multi-billion-instance-designs.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Revolutionizing Pre-silicon Design Robustness Analysis with Li Ding",
+        "url": "https://www.synopsys.com/blogs/chip-design/pre-silicon-design-robustness-analysis-discussion-li-ding.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Balancing Performance and Accuracy for Advanced Node Timing Signoff",
+        "url": "https://semiengineering.com/the-challenge-of-balancing-performance-and-accuracy-for-advanced-node-timing-signoff/"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-4",
+    "name": "PrimePower: RTL to Signoff Power Analysis",
+    "description": "The Synopsys PrimePower product family enables accurate power analysis for block-level and full-chip designs starting from RTL, through the different stages of implementation, and leading to power signoff.",
+    "features": [
+      "PrimePower RTL: RTL power estimation leveraging the Predictive Engine from RTL Architect",
+      "RTL average, peak, glitch, clock, dynamic, leakage, and multi-voltage power analysis & reporting",
+      "Vectorless average and target power what-if analysis",
+      "Gate-level average, peak, glitch, clock, dynamic, leakage, and multi-voltage power analysis & reporting",
+      "Glitch-aware SAIF file generation for implementation power recovery and ECO signoff",
+      "Efficient IPF, STA, & glitch-aware FSDB file generation for use in Ansys RedHawk IR-drop analysis",
+      "Advanced node analysis and signoff including Cell-EM, context-aware leakage, and CCS support",
+      "Graphical debug and waveform visualization"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/signoff-product-fig4?qlt=82&ts=1729273294173&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/signoff/primepower.html",
+    "product_id": "primepower",
+    "portfolio": "Design (EDA)",
+    "category": "Signoff",
+    "product_family": "PrimePower product family",
+    "summary": "The Synopsys PrimePower product family enables accurate power analysis for block-level and full-chip designs starting from RTL, through the different stages of implementation, and leading to power signoff.",
+    "capabilities": [
+      "PrimePower RTL: RTL power estimation leveraging the Predictive Engine from RTL Architect",
+      "RTL average, peak, glitch, clock, dynamic, leakage, and multi-voltage power analysis & reporting",
+      "Vectorless average and target power what-if analysis",
+      "Gate-level average, peak, glitch, clock, dynamic, leakage, and multi-voltage power analysis & reporting",
+      "Glitch-aware SAIF file generation for implementation power recovery and ECO signoff",
+      "Efficient IPF, STA, & glitch-aware FSDB file generation for use in Ansys RedHawk IR-drop analysis",
+      "Advanced node analysis and signoff including Cell-EM, context-aware leakage, and CCS support",
+      "Graphical debug and waveform visualization"
+    ],
+    "related_workflows": [
+      {
+        "name": "RTL Architect",
+        "url": "https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/rtl-architect.html"
+      },
+      {
+        "name": "PrimeTime",
+        "url": "https://www.synopsys.com/implementation-and-signoff/signoff/primetime.html",
+        "product_id": "primetime"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "PrimePower Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/primepower-ds.pdf"
+      },
+      {
+        "type": "Webinar",
+        "title": "Optimize SoC Glitch Power with Accurate Analysis from RTL to Signoff",
+        "url": "https://www.synopsys.com/cgi-bin/imp/videos/reg1.cgi?file=optimize-soc-glitch-power-rtl-signoff"
+      },
+      {
+        "type": "News Release",
+        "title": "Sondrel Selects Synopsys Fusion Design and Verification Platforms to Displace Legacy Design Tools",
+        "url": "https://news.synopsys.com/2021-01-19-Sondrel-Selects-Synopsys-Fusion-Design-and-Verification-Platforms-to-Displace-Legacy-Design-Tools"
+      },
+      {
+        "type": "News Release",
+        "title": "Synopsys and Samsung Collaborate to Deliver Fastest Design Closure and Signoff",
+        "url": "https://news.synopsys.com/2020-12-03-Synopsys-and-Samsung-Foundry-Collaborate-to-Deliver-Fastest-Design-Closure-and-Signoff-for-Process-Nodes-Down-to-3nm"
+      },
+      {
+        "type": "White Paper",
+        "title": "Reducing Glitch Power Waste in Advanced SoCs with a New Methodology",
+        "url": "https://www.synopsys.com/cgi-bin/imp/pdfdla/pdfr1.cgi?file=soc-glitch-power-wp.pdf"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-5",
+    "name": "Synopsys RedHawk-SC",
+    "description": "Synopsys RedHawk-SC, power integrity signoff solution, delivers comprehensive voltage drop and electromigration analysis for full-chip and multi-die designs.",
+    "features": [
+      "Certified Signoff Accuracy: trusted voltage drop and electromigration signoff",
+      "Fast Full-Chip Analysis: cloud-optimized architecture enables fast, scalable signoff",
+      "Comprehensive Coverage: identify power integrity issues across activity scenarios and noise sources",
+      "Multiphysics Fusion: precise root-cause analytics and what-if analysis",
+      "Cloud-Optimized Elastic Compute Architecture",
+      "Root-Cause Analytics, Comprehensive Coverage with SigmaDVD and SigmaAV",
+      "Thermal-Aware Electromigration Analysis",
+      "Chip-Package-System Analysis",
+      "Multi-die EMIR Analysis",
+      "AI-Driven Agentic Design"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/rhsc-power-integrity?qlt=82&ts=1764090019224&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/signoff/redhawk-sc.html",
+    "product_id": "redhawk-sc",
+    "portfolio": "Design (EDA)",
+    "category": "Signoff",
+    "product_family": null,
+    "summary": "Power Integrity and Reliability Signoff",
+    "capabilities": [
+      "Certified Signoff Accuracy: trusted voltage drop and electromigration signoff",
+      "Fast Full-Chip Analysis: cloud-optimized architecture enables fast, scalable signoff",
+      "Comprehensive Coverage: identify power integrity issues across activity scenarios and noise sources",
+      "Multiphysics Fusion: precise root-cause analytics and what-if analysis",
+      "Cloud-Optimized Elastic Compute Architecture",
+      "Root-Cause Analytics, Comprehensive Coverage with SigmaDVD and SigmaAV",
+      "Thermal-Aware Electromigration Analysis",
+      "Chip-Package-System Analysis",
+      "Multi-die EMIR Analysis",
+      "AI-Driven Agentic Design"
+    ],
+    "related_workflows": [
+      {
+        "name": "SeaScape platform",
+        "url": null
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "RedHawk-SC Datasheet",
+        "url": "https://www.synopsys.com/resources/redhawk-sc-ds.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-6",
+    "name": "Synopsys StarRC",
+    "description": "Synopsys StarRC is the EDA industry's gold standard for parasitic extraction, providing a silicon accurate and high-performance extraction solution for SoC, custom digital, analog/mixed-signal, memory IC and 3DIC designs.",
+    "features": [
+      "Superior Performance: StarRC's algorithms & distributed processing enable faster runtimes & better scalability",
+      "Improved Accuracy: Accurate prediction of resistance, capacitance, & inductance optimizes design performance",
+      "Ecosystem Support: Supports standard file formats & integrates with design tools for a faster time-to-market",
+      "In-built field solver Rapid3D",
+      "2.5D and 3DIC extraction support"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/silicon-microchip-hero?qlt=82&ts=1762558303764&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/signoff/starrc.html",
+    "product_id": "starrc",
+    "portfolio": "Design (EDA)",
+    "category": "Signoff",
+    "product_family": "Synopsys Digital Design Family",
+    "summary": "Golden Signoff Parasitic Extraction",
+    "capabilities": [
+      "Superior Performance: StarRC's algorithms & distributed processing enable faster runtimes & better scalability",
+      "Improved Accuracy: Accurate prediction of resistance, capacitance, & inductance optimizes design performance",
+      "Ecosystem Support: Supports standard file formats & integrates with design tools for a faster time-to-market",
+      "In-built field solver Rapid3D",
+      "2.5D and 3DIC extraction support"
+    ],
+    "related_workflows": [
+      {
+        "name": "Digital Design Family",
+        "url": "https://www.synopsys.com/implementation-and-signoff/fusion-design-platform.html"
+      },
+      {
+        "name": "Extraction continuum",
+        "url": "https://www.synopsys.com/manufacturing/tcad/extraction-continuum.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "StarRC Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/starrc-ds.pdf"
+      },
+      {
+        "type": "News Release",
+        "title": "Breakthrough Synopsys IC Validator Technologies Deliver Faster Physical Signoff Convergence",
+        "url": "https://news.synopsys.com/2020-10-20-Breakthrough-Synopsys-IC-Validator-Technologies-Deliver-Faster-Physical-Signoff-Convergence"
+      },
+      {
+        "type": "Blog",
+        "title": "New Parasitic Extraction Requirements for Custom Design SoCs",
+        "url": "https://semiengineering.com/new-parasitic-extraction-requirements-in-custom-design-for-the-next-wave-of-socs/"
+      },
+      {
+        "type": "News Release",
+        "title": "Synopsys Helps Advance IBM's Vision for AI Compute Performance",
+        "url": "https://news.synopsys.com/2020-10-21-Synopsys-Helps-Advance-IBMs-Vision-of-1-000-Times-Improvement-in-AI-Compute-Performance-during-the-Coming-Decade"
+      },
+      {
+        "type": "News Release",
+        "title": "Synopsys and Samsung Collaborate to Deliver Fastest Design Closure and Signoff",
+        "url": "https://news.synopsys.com/2020-12-03-Synopsys-and-Samsung-Foundry-Collaborate-to-Deliver-Fastest-Design-Closure-and-Signoff-for-Process-Nodes-Down-to-3nm"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-7",
+    "name": "VCS: Functional Verification Solution",
+    "description": "The Synopsys VCS functional verification solution is the primary verification solution used by a majority of the world's top semiconductor companies, providing the industry's highest performance simulation and constraint solver engines.",
+    "features": [
+      "Compile time: Partition and distributed compile, dynamic reconfiguration",
+      "Runtime: Dynamic test loading, Save/Restore, constraint solver optimization, HyperSim",
+      "Native Low Power, Xpropagation, Direct Interfaces (DKI, DPI) to High-Level Modeling (SystemC, MATLAB) and AMS simulation",
+      "Dynamic SDC-aware verification with Multi Cycle Path and False Path verification",
+      "Intelligent Coverage Optimization",
+      "Dynamic Performance Optimization",
+      "HyperSim for long running SoC simulations",
+      "Simulation acceleration with ZeBu emulation system"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/vcs-diagram?qlt=82&ts=1795120532238&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/simulation/vcs.html",
+    "product_id": "vcs",
+    "portfolio": "Verification",
+    "category": "Simulation",
+    "product_family": "Synopsys Verification Family",
+    "summary": "The Industry's Highest Performance Simulation Solution",
+    "capabilities": [
+      "Compile time: Partition and distributed compile, dynamic reconfiguration",
+      "Runtime: Dynamic test loading, Save/Restore, constraint solver optimization, HyperSim",
+      "Native Low Power, Xpropagation, Direct Interfaces (DKI, DPI) to High-Level Modeling (SystemC, MATLAB) and AMS simulation",
+      "Dynamic SDC-aware verification with Multi Cycle Path and False Path verification",
+      "Intelligent Coverage Optimization",
+      "Dynamic Performance Optimization",
+      "HyperSim for long running SoC simulations",
+      "Simulation acceleration with ZeBu emulation system"
+    ],
+    "related_workflows": [
+      {
+        "name": "Verdi",
+        "url": "https://www.synopsys.com/verification/debug/verdi.html",
+        "product_id": "verdi"
+      },
+      {
+        "name": "VC Formal",
+        "url": "https://www.synopsys.com/verification/static-and-formal-verification/vc-formal.html",
+        "product_id": "vc-formal"
+      },
+      {
+        "name": "Verdi VMS",
+        "url": "https://www.synopsys.com/verification/debug/verdi-vms.html"
+      },
+      {
+        "name": "Verification IP",
+        "url": "https://www.synopsys.com/verification/verification-ip.html"
+      },
+      {
+        "name": "VC SpyGlass Lint",
+        "url": "https://www.synopsys.com/verification/static-and-formal-verification/vc-spyglass/vc-spyglass-lint.html"
+      },
+      {
+        "name": "ZeBu emulation system",
+        "url": "https://www.synopsys.com/verification/emulation-prototyping/emulation.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "VCS Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/verification/datasheets/vcs-datasheet.pdf"
+      },
+      {
+        "type": "Webinar",
+        "title": "Verify Your SoC Design Efficiently from Planning to Coverage Closure",
+        "url": "https://www.synopsys.com/webinars/soc-design-verification-family.html"
+      },
+      {
+        "type": "Success Story",
+        "title": "Intel: Taint Propagation in VCS Replicates Real-world Vulnerability",
+        "url": "https://www.synopsys.com/success-stories/intel-replicates-real-world-vulnerability.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Reducing Simulation Regression Turnaround Time with Dynamic Performance Optimization",
+        "url": "https://www.synopsys.com/verification/resources/whitepapers/reduce-sim-reg-dpo.html"
+      },
+      {
+        "type": "Blog",
+        "title": "VCS HyperSim: Hyper-Scaling SoC Verification to Accelerate Chip Tape-Out",
+        "url": "https://www.synopsys.com/blogs/chip-design/vcs-hypersim-scaling-soc-verification.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-8",
+    "name": "Verdi",
+    "description": "The Verdi debug and verification management platform is an all-encompassing solution designed to streamline and enhance design entry, debug and verification management, with connection into the FSDB signal database and AI technology to automate debug steps.",
+    "features": [
+      "Decrease Debug Turnaround Time: On-the-fly development checks and AI-driven failure analysis",
+      "Increase Regression Throughput: Complete verification management system",
+      "Debug Third-Party Tool Results: Well-established ecosystem based on the ubiquitous FSDB database",
+      "Accommodate Future Needs: Extensible with standard and user-definable apps",
+      "Core Debug",
+      "Testbench Debug",
+      "AI-Based Advanced Debug",
+      "Power-Aware",
+      "Performance Analysis",
+      "Analog Mixed Signal",
+      "HW/SW Sync Debug",
+      "Emulation and Prototyping",
+      "Integrated Design Environment",
+      "Verification Management"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/verification/debug/verdi.html",
+    "product_id": "verdi",
+    "portfolio": "Verification",
+    "category": "Debug & Verification Management",
+    "product_family": "Synopsys Verification Family",
+    "summary": "Innovative debug and verification management platform",
+    "capabilities": [
+      "Decrease Debug Turnaround Time: On-the-fly development checks and AI-driven failure analysis",
+      "Increase Regression Throughput: Complete verification management system",
+      "Debug Third-Party Tool Results: Well-established ecosystem based on the ubiquitous FSDB database",
+      "Accommodate Future Needs: Extensible with standard and user-definable apps",
+      "Core Debug",
+      "Testbench Debug",
+      "AI-Based Advanced Debug",
+      "Power-Aware",
+      "Performance Analysis",
+      "Analog Mixed Signal",
+      "HW/SW Sync Debug",
+      "Emulation and Prototyping",
+      "Integrated Design Environment",
+      "Verification Management"
+    ],
+    "related_workflows": [],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "Verdi Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/verification/datasheets/verdi-ds.pdf"
+      },
+      {
+        "type": "Event",
+        "title": "Verify Your SoC Design Efficiently from Planning to Coverage Closure",
+        "url": "https://www.synopsys.com/webinars/soc-design-verification-family.html"
+      },
+      {
+        "type": "Datasheet",
+        "title": "Verdi: Debug and Verification Management Platform",
+        "url": "https://www.synopsys.com/content/dam/synopsys/verification/datasheets/verdi-ds.pdf"
+      },
+      {
+        "type": "Video",
+        "title": "Unified Debug Video Series",
+        "url": "https://www.youtube.com/playlist?list=PLEgCreVKPx5ANYtZgq6S4nZp6lZbNpNEQ"
+      },
+      {
+        "type": "Webinar",
+        "title": "Unlocking Next-Gen Debugging: Synopsys Verdi and Euclide IDE Integration",
+        "url": "https://www.synopsys.com/webinars/verdi-euclide-ide-integration.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-9",
+    "name": "VC Formal",
+    "description": "Leveraging the latest formal technologies and Machine Learning techniques, Synopsys VC Formal has the capacity, speed and flexibility to exhaustively verify some of the most complex SoC designs, find deep corner-case design bugs, and achieve formal signoff.",
+    "features": [
+      "Deliver Highest Performance: Formal engines & ML orchestrations find more bugs & achieve more proofs on larger designs",
+      "Enable Formal Signoff: Exhaustive formal analysis catches corner-case bugs & enables signoff for control & datapath",
+      "Ease Formal Adoption: Easy-to-use formal apps, VCS/Verdi integration, and consulting services reduce adoption effort",
+      "Automatic Extracted Properties (AEP)",
+      "Formal Coverage Analyzer (FCA)",
+      "X-Propagation Verification (FXP)",
+      "Connectivity Checking (CC)",
+      "Formal Register Verification (FRV)",
+      "Sequential Equivalence (SEQ)",
+      "Formal Property Verification (FPV)",
+      "Formal Low Power (FLP)",
+      "Formal Testbench Analyzer (FTA)",
+      "Datapath Validation (DPV)",
+      "Functional Safety (FuSa)",
+      "Security Verification (FSV)"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/vc-formal-app-fig1?qlt=82&ts=1681242877408&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/static-and-formal-verification/vc-formal.html",
+    "product_id": "vc-formal",
+    "portfolio": "Verification",
+    "category": "Static & Formal Verification",
+    "product_family": "Synopsys Verification Family",
+    "summary": "Leading Formal Innovations",
+    "capabilities": [
+      "Deliver Highest Performance: Formal engines & ML orchestrations find more bugs & achieve more proofs on larger designs",
+      "Enable Formal Signoff: Exhaustive formal analysis catches corner-case bugs & enables signoff for control & datapath",
+      "Ease Formal Adoption: Easy-to-use formal apps, VCS/Verdi integration, and consulting services reduce adoption effort",
+      "Automatic Extracted Properties (AEP)",
+      "Formal Coverage Analyzer (FCA)",
+      "X-Propagation Verification (FXP)",
+      "Connectivity Checking (CC)",
+      "Formal Register Verification (FRV)",
+      "Sequential Equivalence (SEQ)",
+      "Formal Property Verification (FPV)",
+      "Formal Low Power (FLP)",
+      "Formal Testbench Analyzer (FTA)",
+      "Datapath Validation (DPV)",
+      "Functional Safety (FuSa)",
+      "Security Verification (FSV)"
+    ],
+    "related_workflows": [
+      {
+        "name": "VCS",
+        "url": "https://www.synopsys.com/verification/simulation/vcs.html",
+        "product_id": "vcs"
+      },
+      {
+        "name": "Verdi",
+        "url": "https://www.synopsys.com/verification/debug/verdi.html",
+        "product_id": "verdi"
+      },
+      {
+        "name": "VC SpyGlass",
+        "url": "https://www.synopsys.com/verification/static-and-formal-verification/vc-spyglass.html"
+      },
+      {
+        "name": "VC Z01X Fault Simulation",
+        "url": "https://www.synopsys.com/verification/simulation/vc-z01x.html"
+      },
+      {
+        "name": "Formal Verification Services",
+        "url": "https://www.synopsys.com/verification/services-costart.html#fv"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "VC Formal Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/verification/datasheets/vc-formal-datasheet.pdf"
+      },
+      {
+        "type": "Blog",
+        "title": "Qualcomm Insights into Unreachability Analysis",
+        "url": "https://semiwiki.com/eda/336219-qualcomm-insights-into-unreachability-analysis/"
+      },
+      {
+        "type": "Event",
+        "title": "VC Formal SIG US 2024",
+        "url": "https://www.synopsys.com/verification/resources/events/formal-sig-2024.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Reducing Errors and Iterations with an Enhanced Timing Constraints Signoff Flow",
+        "url": "https://www.synopsys.com/blogs/chip-design/timing-constraints-signoff-flow.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Unlocking Formal Signoff Methodology",
+        "url": "https://www.synopsys.com/verification/resources/whitepapers/formal-signoff-methodology.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-10",
+    "name": "ZeBu Server 5",
+    "description": "Synopsys ZeBu Server 5 emulation system with software-defined innovations delivers 2X the emulation performance and 2x higher throughput compared to its predecessor, to enable SoC verification and software bring-up.",
+    "features": [
+      "2X Higher Throughput",
+      "Scalable Up To 30 Billion Gates",
+      "Improved Energy Use",
+      "Advancing Digital Twins",
+      "Unmatched Reliability",
+      "Future-Proof Technology",
+      "Faster compile, advanced debug, power analysis, simulation acceleration, and hybrid emulation",
+      "Cutting power consumption in half"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/ZS5-hero?qlt=82&ts=1770245206417&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/emulation/zebu-server.html",
+    "product_id": "zebu-server",
+    "portfolio": "Verification",
+    "category": "Emulation & Prototyping",
+    "product_family": "ZeBu Emulation",
+    "summary": "Industry’s Highest Capacity Emulator for Fast System Bring-Up",
+    "capabilities": [
+      "2X Higher Throughput",
+      "Scalable Up To 30 Billion Gates",
+      "Improved Energy Use",
+      "Advancing Digital Twins",
+      "Unmatched Reliability",
+      "Future-Proof Technology",
+      "Faster compile, advanced debug, power analysis, simulation acceleration, and hybrid emulation",
+      "Cutting power consumption in half"
+    ],
+    "related_workflows": [
+      {
+        "name": "Emulation",
+        "url": "https://www.synopsys.com/verification/emulation-prototyping/emulation.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Spec Sheet",
+        "title": "ZeBu Server 5 Spec Sheet",
+        "url": "https://www.synopsys.com/verification/resources/datasheets/zebu-server-5.html"
+      },
+      {
+        "type": "Video",
+        "title": "Introducing Software-Defined Hardware-Assisted Verification",
+        "url": "https://images.synopsys.com/is/image/synopsys/hav-family-thumbnail?qlt=82&ts=1772744541940&$responsive$&fit=constrain&dpr=off&wid=400"
+      },
+      {
+        "type": "Blog",
+        "title": "Introducing Software-Defined Hardware-Assisted Verification: A New Benchmark for AI-Era Chip Design",
+        "url": "https://www.synopsys.com/blogs/chip-design/software-defined-hardware-assisted-verification.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Networking SoC Pre-Silicon Verification with Ixia IxVerify Test Solution and Synopsys ZeBu Emulation",
+        "url": "https://www.synopsys.com/cgi-bin/verification/dsdla/pdfr1.cgi?file=networking-ixia-zebu-wp.pdf"
+      },
+      {
+        "type": "White Paper",
+        "title": "Software-Defined Hardware-Assisted Verification for the AI Era",
+        "url": "https://www.synopsys.com/resources/software-defined-hardware-assisted-verification-ai-era.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-11",
+    "name": "ZeBu-200",
+    "description": "Synopsys ZeBu-200 is the industry's fastest software-defined emulation platform, ideal for executing complex and long-running workloads needed for power and performance analysis as well as software/hardware validation.",
+    "features": [
+      "Performance: Up to 2X vs ZeBu EP",
+      "Capacity: 2X higher capacity per FPGA vs. ZeBu EP",
+      "Highest performance emulator with capacity scalable from 240 MG to 23 BG",
+      "Advanced debug capabilities with improved trace memory, enabling at-speed capture of design waveforms and traces",
+      "Support for all key emulation use cases: early RTL verification, RTL regressions, software bring-up, software/ hardware validation, power/performance analysis",
+      "Configurable for prototyping use cases utilizing EP-Ready Hardware"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/zebu-200-hero-aem?qlt=82&ts=1772557489196&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/emulation/zebu-200.html",
+    "product_id": "zebu-200",
+    "portfolio": "Verification",
+    "category": "Emulation & Prototyping",
+    "product_family": "ZeBu Emulation",
+    "summary": "Software-Defined EP-Ready Emulation",
+    "capabilities": [
+      "Performance: Up to 2X vs ZeBu EP",
+      "Capacity: 2X higher capacity per FPGA vs. ZeBu EP",
+      "Highest performance emulator with capacity scalable from 240 MG to 23 BG",
+      "Advanced debug capabilities with improved trace memory, enabling at-speed capture of design waveforms and traces",
+      "Support for all key emulation use cases: early RTL verification, RTL regressions, software bring-up, software/ hardware validation, power/performance analysis",
+      "Configurable for prototyping use cases utilizing EP-Ready Hardware"
+    ],
+    "related_workflows": [
+      {
+        "name": "Emulation",
+        "url": "https://www.synopsys.com/verification/emulation-prototyping/emulation.html"
+      },
+      {
+        "name": "HAPS-200",
+        "url": "https://www.synopsys.com/verification/emulation-prototyping/prototyping/haps-200.html",
+        "product_id": "haps-200"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Spec Sheet",
+        "title": "ZeBu-200 Spec Sheet",
+        "url": "https://www.synopsys.com/verification/resources/datasheets/zebu-200.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Hardware-Assisted Verification: Scaling for Modern Semiconductor Complexity",
+        "url": "https://www.synopsys.com/verification/resources/whitepapers/scaling-modern-complexity-hav-wp.html"
+      },
+      {
+        "type": "Webinar",
+        "title": "Accelerating AI Hardware: NVIDIA’s Journey with Synopsys HAPS Prototyping Solutions",
+        "url": "https://www.synopsys.com/webinars/accelerating-ai-hardware-nvidia-haps.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Benchmark Before You Build",
+        "url": "https://www.synopsys.com/verification/resources/whitepapers/benchmark-before-you-build.html"
+      },
+      {
+        "type": "Webinar",
+        "title": "Verifying AI Designs - Solving the Challenge of Quadrillions of Verification Cycles",
+        "url": "https://www.synopsys.com/webinars/verifying-ai-designs.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-12",
+    "name": "HAPS-200",
+    "description": "HAPS-200 6 FPGA is the industry mainstream prototyping platform succeeding HAPS-100 4 FPGA; HAPS-200 12 FPGA targets large prototype complexities for multi-die and AI applications.",
+    "features": [
+      "Performance: Up to 2X vs HAPS-100 Higher performance TDM; Higher host interface bandwidth, higher debug bandwidth",
+      "Ease of re-cabling / reduced barrier to re-cabling for performance optimization",
+      "Capacity scaling from single FPGA to multi-rack setup",
+      "Ease of HW cabling setup and in-field replaceability of connectors",
+      "Better Debug capacity and bandwidth; 4x vs HAPS-100",
+      "Faster compile time maintains turnaround time for larger design sizes",
+      "Compatibility with HAPS ecosystem",
+      "Configurable for emulation utilizing Synopsys ZeBu Software"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/haps-200-hero-aem?qlt=82&ts=1773244165008&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/prototyping/haps-200.html",
+    "product_id": "haps-200",
+    "portfolio": "Verification",
+    "category": "Emulation & Prototyping",
+    "product_family": "HAPS Prototyping",
+    "summary": "Software-Defined EP-Ready Prototyping",
+    "capabilities": [
+      "Performance: Up to 2X vs HAPS-100 Higher performance TDM; Higher host interface bandwidth, higher debug bandwidth",
+      "Ease of re-cabling / reduced barrier to re-cabling for performance optimization",
+      "Capacity scaling from single FPGA to multi-rack setup",
+      "Ease of HW cabling setup and in-field replaceability of connectors",
+      "Better Debug capacity and bandwidth; 4x vs HAPS-100",
+      "Faster compile time maintains turnaround time for larger design sizes",
+      "Compatibility with HAPS ecosystem",
+      "Configurable for emulation utilizing Synopsys ZeBu Software"
+    ],
+    "related_workflows": [
+      {
+        "name": "Pre-Silicon Prototyping",
+        "url": "https://www.synopsys.com/verification/emulation-prototyping/prototyping.html"
+      },
+      {
+        "name": "ZeBu-200",
+        "url": "https://www.synopsys.com/verification/emulation-prototyping/emulation/zebu-200.html",
+        "product_id": "zebu-200"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Spec Sheet",
+        "title": "HAPS-200 Spec Sheet",
+        "url": "https://www.synopsys.com/verification/resources/datasheets/haps-200.html"
+      },
+      {
+        "type": "Webinar",
+        "title": "Accelerating AI Hardware: NVIDIA’s Journey with Synopsys HAPS Prototyping Solutions",
+        "url": "https://www.synopsys.com/webinars/accelerating-ai-hardware-nvidia-haps.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Skymizer Reduces Verification Cycles for AI Accelerator IP Development by 33% with Synopsys HAPS Prototyping",
+        "url": "https://www.synopsys.com/blogs/chip-design/ai-accelerator-ip-development.html"
+      },
+      {
+        "type": "Webinar",
+        "title": "Verifying AI Designs - Solving the Challenge of Quadrillions of Verification Cycles",
+        "url": "https://www.synopsys.com/webinars/verifying-ai-designs.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Hardware-Assisted Verification: Scaling for Modern Semiconductor Complexity",
+        "url": "https://www.synopsys.com/verification/resources/whitepapers/scaling-modern-complexity-hav-wp.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-13",
+    "name": "HAPS-100",
+    "description": "HAPS-100 is the industry's highest performance and most scalable pre-silicon prototyping system, ensuring all the pieces you design, including at-speed interfaces, work together in the system.",
+    "features": [
+      "Fastest Performance: For software development & validation with 20-50 MHz for complex SoCs & up to 500 MHz for IP",
+      "Highest Debug Productivity: Through innovative system architecture with 4x signal capture and 4x higher debug performance",
+      "Enterprise & Ecosystem Scalability: Enables multi-design, multi-user parallelization at scale",
+      "Asynchronous clocks",
+      "At-speed prototyping interfaces",
+      "Desktop or enterprise form factors",
+      "HAPS-100 1 FPGA: Desktop form factor",
+      "HAPS-100 4 FPGA: Desktop or enterprise form factor",
+      "HAPS-100 12 FPGA: Enterprise form factor, optimized for 1 BG+ designs"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/HAPS-hero?qlt=82&ts=1770245060730&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/prototyping/haps-100.html",
+    "product_id": "haps-100",
+    "portfolio": "Verification",
+    "category": "Emulation & Prototyping",
+    "product_family": "HAPS Prototyping",
+    "summary": "The industry's highest performance and most scalable pre-silicon prototyping system",
+    "capabilities": [
+      "Fastest Performance: For software development & validation with 20-50 MHz for complex SoCs & up to 500 MHz for IP",
+      "Highest Debug Productivity: Through innovative system architecture with 4x signal capture and 4x higher debug performance",
+      "Enterprise & Ecosystem Scalability: Enables multi-design, multi-user parallelization at scale",
+      "Asynchronous clocks",
+      "At-speed prototyping interfaces",
+      "Desktop or enterprise form factors",
+      "HAPS-100 1 FPGA: Desktop form factor",
+      "HAPS-100 4 FPGA: Desktop or enterprise form factor",
+      "HAPS-100 12 FPGA: Enterprise form factor, optimized for 1 BG+ designs"
+    ],
+    "related_workflows": [
+      {
+        "name": "Pre-Silicon Prototyping",
+        "url": "https://www.synopsys.com/verification/emulation-prototyping/prototyping.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Spec Sheet",
+        "title": "HAPS-100 Spec Sheet",
+        "url": "https://www.synopsys.com/cgi-bin/proto/pdfdla/pdfr1.cgi?file=haps-100-ss.pdf"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-14",
+    "name": "Platform Architect",
+    "description": "Synopsys Platform Architect is a SystemC standards-based performance and power analysis tool for early SoC architecture exploration and design, using transaction-level simulation to predict and optimize architecture KPIs.",
+    "features": [
+      "Extensive Model Library",
+      "Rapid Workload Capture",
+      "Application-Specific Support",
+      "Power Analysis using IEEE-1801 UPF power monitors",
+      "Intuitive Tradeoff Analysis",
+      "Design Space Exploration",
+      "User-Friendly Interface",
+      "Automated Task Execution",
+      "Standards-Based Simulation (IEEE-1666 SystemC)",
+      "Collaborative Access with the Platform Architect Development Kit"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/platform-architect-schedule-savings-1?qlt=82&ts=1790874809704&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/virtual-prototyping/platform-architect.html",
+    "product_id": "platform-architect",
+    "portfolio": "Verification",
+    "category": "Virtual Prototyping",
+    "product_family": "Synopsys Virtual Prototyping",
+    "summary": "SoC Architecture Analysis and Optimization for Performance and Power",
+    "capabilities": [
+      "Extensive Model Library",
+      "Rapid Workload Capture",
+      "Application-Specific Support",
+      "Power Analysis using IEEE-1801 UPF power monitors",
+      "Intuitive Tradeoff Analysis",
+      "Design Space Exploration",
+      "User-Friendly Interface",
+      "Automated Task Execution",
+      "Standards-Based Simulation (IEEE-1666 SystemC)",
+      "Collaborative Access with the Platform Architect Development Kit"
+    ],
+    "related_workflows": [
+      {
+        "name": "Platform Architect for Multi-Die",
+        "url": "https://www.synopsys.com/verification/virtual-prototyping/platform-architect-multi-die.html"
+      },
+      {
+        "name": "Platform Architect Models",
+        "url": "https://www.synopsys.com/verification/virtual-prototyping/platform-architect-models.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "Platform Architect Datasheet",
+        "url": "https://www.synopsys.com/cgi-bin/proto/pdfdla/pdfr1.cgi?file=platform_architect_ds.pdf"
+      },
+      {
+        "type": "Event",
+        "title": "Virtual Prototyping Day - An online event | June 24, 2026",
+        "url": "https://www.synopsys.com/events/virtual-prototyping-day.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Faster, More Collaborative SoC and Chiplet Architecture Exploration: Introducing Synopsys Platform Architect Development Kit (PADK)",
+        "url": "https://www.synopsys.com/blogs/chip-design/cloud-based-soc-virtual-prototyping.html"
+      },
+      {
+        "type": "Webinar",
+        "title": "Synopsys Collaboration Framework to Boost SoC/Chiplet Architecture Performance Analysis and Optimization",
+        "url": "https://www.synopsys.com/webinars/soc-performance-with-collaboration-framework-padk.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Avoiding Multi-Die System Re-spins with New Early Architecture Exploration Technology",
+        "url": "https://www.synopsys.com/blogs/chip-design/system-architecture-design-tools.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-15",
+    "name": "Virtualizer",
+    "description": "Synopsys Virtualizer is a tool suite that enables the creation of virtual prototypes of target hardware allowing developers to develop, test, and debug unmodified software binaries; its output is a Virtualizer Development Kit (VDK).",
+    "features": [
+      "Largest TLM Model Library/Ecosystem",
+      "Virtualizer Native Execution",
+      "Hybrid Emulation",
+      "Virtualizer Studio",
+      "CI/CD Regression",
+      "Automotive VDK"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/verification/virtual-prototyping/virtualizer.html",
+    "product_id": "virtualizer",
+    "portfolio": "Verification",
+    "category": "Virtual Prototyping",
+    "product_family": "Synopsys Virtual Prototyping",
+    "summary": "Create Virtual Prototypes of Target Hardware",
+    "capabilities": [
+      "Largest TLM Model Library/Ecosystem",
+      "Virtualizer Native Execution",
+      "Hybrid Emulation",
+      "Virtualizer Studio",
+      "CI/CD Regression",
+      "Automotive VDK"
+    ],
+    "related_workflows": [
+      {
+        "name": "Silver",
+        "url": "https://www.synopsys.com/verification/virtual-prototyping/silver.html"
+      },
+      {
+        "name": "HAPS",
+        "url": "https://www.synopsys.com/verification/emulation-prototyping/prototyping.html"
+      },
+      {
+        "name": "Platform Architect",
+        "url": "https://www.synopsys.com/verification/virtual-prototyping/platform-architect.html",
+        "product_id": "platform-architect"
+      },
+      {
+        "name": "ImperasDV",
+        "url": "https://www.synopsys.com/verification/imperasdv.html"
+      },
+      {
+        "name": "ZeBu",
+        "url": "https://www.synopsys.com/verification/emulation-prototyping/emulation.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "Virtualizer Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/gated-assets/verification/virtualizer_ds.pdf"
+      },
+      {
+        "type": "Blog",
+        "title": "Transforming Edge Software Development with Arm-based Virtual Prototyping",
+        "url": "https://www.synopsys.com/blogs/chip-design/virtualizer-native-execution-arm.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Virtualizer Native Execution Accelerates Software Defined Product Development for Arm Solutions",
+        "url": "https://www.synopsys.com/verification/resources/whitepapers/virtualizer-native-execution-accelerates-sw-defined-product-development-for-arm-solutions-wp.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Virtual Prototyping: Use Cases & Benefits",
+        "url": "https://www.synopsys.com/blogs/chip-design/use-cases-benefits-synopsys-virtual-prototyping.html"
+      },
+      {
+        "type": "News Release",
+        "title": "Synopsys Introduces Virtualizer Native Execution on Arm Hardware to Accelerate Software-defined Product Development",
+        "url": "https://news.synopsys.com/2025-03-10-Synopsys-Introduces-Virtualizer-Native-Execution-on-Arm-Hardware-to-Accelerate-Software-defined-Product-Development"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-16",
+    "name": "PrimeSim HSPICE",
+    "description": "PrimeSim HSPICE is the industry's gold standard for accurate circuit simulation and offers foundry-certified MOS device models with state-of-the-art simulation and analysis algorithms.",
+    "features": [
+      "Foundry-certified MOS device models",
+      "Chip/package/board/backplane signal integrity simulation",
+      "Cell and memory characterization",
+      "Analog mixed signal IC design"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-hspice.html",
+    "product_id": "primesim-hspice",
+    "portfolio": "Design (EDA)",
+    "category": "AMS Simulation",
+    "product_family": "PrimeSim Continuum",
+    "summary": "The Gold Standard for Accurate Circuit Simulation",
+    "capabilities": [
+      "Foundry-certified MOS device models",
+      "Chip/package/board/backplane signal integrity simulation",
+      "Cell and memory characterization",
+      "Analog mixed signal IC design"
+    ],
+    "related_workflows": [
+      {
+        "name": "PrimeSim",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation.html"
+      },
+      {
+        "name": "PrimeSim SPICE",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-spice.html"
+      },
+      {
+        "name": "PrimeSim Reliability Analysis",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-reliability-analysis.html"
+      },
+      {
+        "name": "PrimeWave Design Environment",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primewave.html"
+      },
+      {
+        "name": "PrimeSim Pro",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-pro.html"
+      },
+      {
+        "name": "PrimeSim XA",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-xa.html",
+        "product_id": "primesim-xa"
+      },
+      {
+        "name": "Custom Compiler",
+        "url": "https://www.synopsys.com/implementation-and-signoff/custom-design-platform/custom-compiler.html",
+        "product_id": "custom-compiler"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "PrimeSim HSPICE Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/primesim-hspice-ds.pdf"
+      },
+      {
+        "type": "News Release",
+        "title": "PrimeSim Continuum Accelerates the Design of ICs for Memory, AI, Automotive and 5G Applications",
+        "url": "https://news.synopsys.com/2021-04-20-Synopsys-Unleashes-PrimeSim-Continuum-Solution-to-Accelerate-the-Design-of-Hyper-Convergent-ICs-for-Memory-AI-Automotive-and-5G-Applications"
+      },
+      {
+        "type": "Blog",
+        "title": "PrimeSim Continuum Meets the Challenge of Hyper-Convergent ICs with Faster SPICE Engines",
+        "url": "https://www.synopsys.com/blogs/chip-design/primesim-continuum-ic-hyperconvergence.html"
+      },
+      {
+        "type": "Article",
+        "title": "Synopsys Tackles SoC Design with Unified Circuit Simulation Flow",
+        "url": "https://www.eetimes.com/synopsys-tackles-soc-design-with-unified-circuit-simulation-flow/#"
+      },
+      {
+        "type": "Blog",
+        "title": "Why Hyper-Convergent Chip Designs Call for a New Approach to Circuit Simulation",
+        "url": "https://www.synopsys.com/blogs/chip-design/ic-design-tools-enable-ic-hyperconvergence.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-17",
+    "name": "PrimeSim XA",
+    "description": "PrimeSim XA simulator is the leading FastSPICE for SRAM, Custom Digital and mixed-signal verification, delivering superior performance and capacity while maintaining SPICE accuracy.",
+    "features": [
+      "Advanced simulation intelligence automatically recognizes devices, topologies and hierarchies",
+      "Fully integrated with PrimeWave design environment and waveform viewer",
+      "Key engine inside PrimeSim Reliability Analysis (Fault simulation, Static Circuit Check, IR/EM, Variation)"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-xa.html",
+    "product_id": "primesim-xa",
+    "portfolio": "Design (EDA)",
+    "category": "AMS Simulation",
+    "product_family": "PrimeSim Continuum",
+    "summary": "Performance and Capacity for SRAM, Custom Digital, and Mixed-signal Verification",
+    "capabilities": [
+      "Advanced simulation intelligence automatically recognizes devices, topologies and hierarchies",
+      "Fully integrated with PrimeWave design environment and waveform viewer",
+      "Key engine inside PrimeSim Reliability Analysis (Fault simulation, Static Circuit Check, IR/EM, Variation)"
+    ],
+    "related_workflows": [
+      {
+        "name": "PrimeSim",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation.html"
+      },
+      {
+        "name": "PrimeSim SPICE",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-spice.html"
+      },
+      {
+        "name": "PrimeSim HSPICE",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-hspice.html",
+        "product_id": "primesim-hspice"
+      },
+      {
+        "name": "PrimeSim Reliability Analysis",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-reliability-analysis.html"
+      },
+      {
+        "name": "PrimeSim Pro",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-pro.html"
+      },
+      {
+        "name": "PrimeSim Custom Fault",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-custom-fault.html"
+      },
+      {
+        "name": "Custom Compiler",
+        "url": "https://www.synopsys.com/implementation-and-signoff/custom-design-platform/custom-compiler.html",
+        "product_id": "custom-compiler"
+      },
+      {
+        "name": "PrimeWave Design Environment",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primewave.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "PrimeSim XA Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/primesim-xa-ds.pdf"
+      },
+      {
+        "type": "Article",
+        "title": "Synopsys Unified Circuit Simulation Workflow Tackles SoC Design Complexity",
+        "url": "https://www.eetasia.com/synopsys-unified-circuit-simulation-workflow-tackles-soc-design-complexity/"
+      },
+      {
+        "type": "News Release",
+        "title": "PrimeSim Continuum Accelerates the Design of ICs for Memory, AI, Automotive and 5G Applications",
+        "url": "https://news.synopsys.com/2021-04-20-Synopsys-Unleashes-PrimeSim-Continuum-Solution-to-Accelerate-the-Design-of-Hyper-Convergent-ICs-for-Memory-AI-Automotive-and-5G-Applications"
+      },
+      {
+        "type": "Designer's Digest",
+        "title": "PrimeSim Continumm is Poised to Change the Way We Design and Signoff Hyper-Convergent ICs",
+        "url": "https://www.synopsys.com/implementation-and-signoff/resources/newsletters/designers-digest/interview/primesim.html"
+      },
+      {
+        "type": "Blog",
+        "title": "Why Hyper-Convergent Chip Designs Call for a New Approach to Circuit Simulation",
+        "url": "https://www.synopsys.com/blogs/chip-design/ic-design-tools-enable-ic-hyperconvergence.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-18",
+    "name": "Custom Compiler",
+    "description": "Synopsys Custom Compiler, enabled with Synopsys Multiphysics Fusion capabilities, is a modern design environment for full-custom analog, custom digital, RF, and mixed-signal IC design.",
+    "features": [
+      "Mixed-signal design entry, design debug, simulation management, analysis, and reporting",
+      "Fast, user-friendly polygon editing and visually assisted automation that delivers 2-10X higher productivity",
+      "Built-in verification capabilities, including design rule checking, electromigration analysis, and parasitic extraction",
+      "Integrated multiphysics HFSS-IC analysis",
+      "Support for templates, early parasitic simulation, and multiphysics-aware analysis"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/custom-design-platform/custom-compiler.html",
+    "product_id": "custom-compiler",
+    "portfolio": "Design (EDA)",
+    "category": "Custom Design Family",
+    "product_family": "Synopsys Custom Design Family",
+    "summary": "Best-in-Class Technology for Custom Design",
+    "capabilities": [
+      "Mixed-signal design entry, design debug, simulation management, analysis, and reporting",
+      "Fast, user-friendly polygon editing and visually assisted automation that delivers 2-10X higher productivity",
+      "Built-in verification capabilities, including design rule checking, electromigration analysis, and parasitic extraction",
+      "Integrated multiphysics HFSS-IC analysis",
+      "Support for templates, early parasitic simulation, and multiphysics-aware analysis"
+    ],
+    "related_workflows": [
+      {
+        "name": "IC Validator",
+        "url": "https://www.synopsys.com/implementation-and-signoff/physical-verification.html"
+      },
+      {
+        "name": "NanoTime",
+        "url": "https://www.synopsys.com/implementation-and-signoff/signoff/nanotime.html"
+      },
+      {
+        "name": "PrimeSim",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation.html"
+      },
+      {
+        "name": "StarRC",
+        "url": "https://www.synopsys.com/implementation-and-signoff/signoff/starrc.html",
+        "product_id": "starrc"
+      },
+      {
+        "name": "PrimeLib",
+        "url": "https://www.synopsys.com/implementation-and-signoff/signoff/primelib.html"
+      },
+      {
+        "name": "PrimeWave Design Environment",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primewave.html"
+      },
+      {
+        "name": "PrimeSim Reliability",
+        "url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-reliability-analysis.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "Custom Compiler Datasheet",
+        "url": "https://www.synopsys.com/content/dam/synopsys/implementation-signoff/datasheets/custom-compiler-ds.pdf"
+      },
+      {
+        "type": "Blog",
+        "title": "1:1 Avina Verma: Insights on Custom Routing",
+        "url": "https://www.synopsys.com/blogs/chip-design/avina-verma-custom-routing-technology-interview.html"
+      },
+      {
+        "type": "Webinar",
+        "title": "Analog Design on the Cloud",
+        "url": "https://www.synopsys.com/webinars/analog-design-in-cloud.html"
+      },
+      {
+        "type": "Blog",
+        "title": "How to Radically Improve Analog Layout Efficienty with Highly Reusable User-Defined Devices",
+        "url": "https://www.synopsys.com/blogs/chip-design/improving-analog-layout-efficiency-with-reusable-user-defined-device.html"
+      },
+      {
+        "type": "News Release",
+        "title": "Synopsys Delivers Enhanced Design Productivity to Nanya Technology",
+        "url": "https://news.synopsys.com/2021-05-05-Synopsys-Delivers-Enhanced-Memory-Design-Productivity-to-Nanya-Technology"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-19",
+    "name": "3DIC Compiler",
+    "description": "The Synopsys 3DIC Compiler platform enables efficient multi-die/advanced package co-design and optimization for 2.5D and 3D multi-die designs.",
+    "features": [
+      "Seamless, in-design, signoff-quality multiphysics solvers for thermal, power integrity, signal integrity, and stress analysis",
+      "Automated high-speed die-to-die routing for UCIe and HBM",
+      "Support for advanced packaging technologies including silicon interposer, organic interposer, LSI bridge, fanout, and system-on-wafer",
+      "Support for major foundries including TSMC, Samsung, Intel Foundry, GlobalFoundries, Rapidus, and UMC",
+      "Integration with silicon-proven Synopsys IP",
+      "Combination with Synopsys TestMAX and Silicon Lifecycle Management solutions enables test, repair, & analytics functions"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/3dic-compiler-fig1-1?qlt=82&ts=1759774074176&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/3dic-design.html",
+    "product_id": "3dic-design",
+    "portfolio": "Design (EDA)",
+    "category": "Multi-die Design",
+    "product_family": null,
+    "summary": "The Industry’s Only Unified Exploration-to-Signoff Platform for 2.5D and 3D Multi-Die Designs",
+    "capabilities": [
+      "Seamless, in-design, signoff-quality multiphysics solvers for thermal, power integrity, signal integrity, and stress analysis",
+      "Automated high-speed die-to-die routing for UCIe and HBM",
+      "Support for advanced packaging technologies including silicon interposer, organic interposer, LSI bridge, fanout, and system-on-wafer",
+      "Support for major foundries including TSMC, Samsung, Intel Foundry, GlobalFoundries, Rapidus, and UMC",
+      "Integration with silicon-proven Synopsys IP",
+      "Combination with Synopsys TestMAX and Silicon Lifecycle Management solutions enables test, repair, & analytics functions"
+    ],
+    "related_workflows": [
+      {
+        "name": "Platform Architect for Multi-Die",
+        "url": "https://www.synopsys.com/verification/virtual-prototyping/platform-architect-multi-die.html"
+      },
+      {
+        "name": "Digital Design Family",
+        "url": "https://www.synopsys.com/implementation-and-signoff/fusion-design-platform.html"
+      },
+      {
+        "name": "Silicon Lifecycle Management and Test",
+        "url": "https://www.synopsys.com/solutions/silicon-lifecycle-management.html",
+        "solution_id": "silicon-lifecycle-management"
+      },
+      {
+        "name": "Design Signoff",
+        "url": "https://www.synopsys.com/implementation-and-signoff/signoff.html"
+      },
+      {
+        "name": "RedHawk-SC",
+        "url": "https://www.synopsys.com/implementation-and-signoff/signoff/redhawk-sc.html",
+        "product_id": "redhawk-sc"
+      },
+      {
+        "name": "RedHawk-SC Electrothermal",
+        "url": "https://www.synopsys.com/implementation-and-signoff/signoff/redhawk-sc-electrothermal.html"
+      },
+      {
+        "name": "HFSS-IC",
+        "url": "https://ansys.synopsys.com/products/electronics/ansys-hfss-ic"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Brochure",
+        "title": "3DIC Compiler Brochure",
+        "url": "https://www.synopsys.com/resources/3dicc-brochure.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Automated High-Speed Interface Routing in Multi-Die Designs",
+        "url": "https://www.synopsys.com/resources/multi-die-auto-routing-wp.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "What Designers Need to Know About Advanced Packaging for Multi-Die Designs",
+        "url": "https://www.synopsys.com/multi-die-system/advanced-packaging.html"
+      },
+      {
+        "type": "Success Story",
+        "title": "Learn How Leading Semiconductor Companies Are Achieving Multi-Die Design Success With Synopsys",
+        "url": "https://www.synopsys.com/solutions/multi-die-design/customer-success.html"
+      },
+      {
+        "type": "News Release",
+        "title": "Synopsys Enables AMD Instinct™ MI455X GPU Design with Comprehensive Multi-Die Solution",
+        "url": "https://news.synopsys.com/2026-07-23-Synopsys-Enables-AMD-Instinct-TM-MI455X-GPU-Design-with-Comprehensive-Multi-Die-Solution"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-20",
+    "name": "Synopsys Complete IP Solution for PCI Express 7.0",
+    "description": "Synopsys offers a complete IP solution for PCIe 7.0, consisting of PHY, controller, IDE security module, and verification IP, providing secure data transfers up to 512 GB/s bidirectional in a x16 configuration.",
+    "features": [
+      "Supports the latest features of PCIe 7.0 specification",
+      "Supports PAM-4 signaling and up to x16 lane configurations with bifurcation",
+      "Unique DSP algorithms deliver best-in-class power efficiency across channels",
+      "Patent-pending diagnostic features enable near zero link downtime",
+      "Supports L0p substate power state",
+      "Supports unordered IO traffic and multiple VCs",
+      "Industry's most comprehensive RAS-DES features to simplify debug and bring-up",
+      "Available with support for Arm Confidential Compute Architecture (CCA)",
+      "High-performance AES-GCM based packet encryption, decryption, authentication",
+      "TDISP support",
+      "FIPS 140-3 certification ready"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/pcie-7-0-diagram?qlt=82&ts=1717617407257&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip/pci-express/pci-express-7.html",
+    "product_id": "pci-express-7",
+    "portfolio": "Synopsys IP",
+    "category": "Interface IP",
+    "product_family": "PCI Express",
+    "summary": "Helping Mitigate HPC and AI Data Bottlenecks",
+    "capabilities": [
+      "Supports the latest features of PCIe 7.0 specification",
+      "Supports PAM-4 signaling and up to x16 lane configurations with bifurcation",
+      "Unique DSP algorithms deliver best-in-class power efficiency across channels",
+      "Patent-pending diagnostic features enable near zero link downtime",
+      "Supports L0p substate power state",
+      "Supports unordered IO traffic and multiple VCs",
+      "Industry's most comprehensive RAS-DES features to simplify debug and bring-up",
+      "Available with support for Arm Confidential Compute Architecture (CCA)",
+      "High-performance AES-GCM based packet encryption, decryption, authentication",
+      "TDISP support",
+      "FIPS 140-3 certification ready"
+    ],
+    "related_workflows": [
+      {
+        "name": "Synopsys PCIe IP Solutions",
+        "url": "https://www.synopsys.com/designware-ip/interface-ip/pci-express.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Blog",
+        "title": "From Gate‑All‑Around to Complementary FETs: What’s Next in Transistor Scaling",
+        "url": "https://www.synopsys.com/blogs/chip-design/gate-all-around-complementary-fets-whats-next-transistor-scaling.html"
+      },
+      {
+        "type": "Blog",
+        "title": "CXL 4.0 Arrives — Synopsys Unlocks the Next Leap in AI-Scale Memory Connectivity",
+        "url": "https://www.synopsys.com/blogs/chip-design/cxl-4-ip-solution-ai-memory-connectivity.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Standards-Compliant 112G PHY for Linear Optics: Driving Efficient AI Infrastructure",
+        "url": "https://www.synopsys.com/resources/standards-compliant-112g-phy-for-linear-optics.html"
+      },
+      {
+        "type": "Article",
+        "title": "Securing UALink: Introducing Synopsys UALinkSec\\_200 Security Module",
+        "url": "https://www.synopsys.com/articles/securing-ualink-security-module.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-21",
+    "name": "Synopsys IP for PCI Express (PCIe) 6.x",
+    "description": "Synopsys IP for PCI Express (PCIe) 6.x complete solution, operating at 64 GT/s data rates, enables real-time data connectivity with low-latency and high-throughput for high-performance computing, storage, and AI SoCs.",
+    "features": [
+      "Complete solution encompassing controller, PHY, verification and Integrity and Data Encryption (IDE) security module IP",
+      "Supports PAM-4 signaling, FLIT mode, L0p power state",
+      "Controller IP for PCIe 6.x",
+      "IDE Security Module",
+      "PHY IP for PCIe 6.x",
+      "Verification IP for PCIe 6.x"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/pcie-connector-motherboard-4?qlt=82&ts=1757960010977&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip/pci-express/pci-express-6.html",
+    "product_id": "pci-express-6",
+    "portfolio": "Synopsys IP",
+    "category": "Interface IP",
+    "product_family": "PCI Express",
+    "summary": "Synopsys IP for PCI Express (PCIe) 6.x complete solution, operating at 64 GT/s data rates, enables real-time data connectivity with low-latency and high-throughput for high-performance computing, storage, and AI SoCs.",
+    "capabilities": [
+      "Complete solution encompassing controller, PHY, verification and Integrity and Data Encryption (IDE) security module IP",
+      "Supports PAM-4 signaling, FLIT mode, L0p power state",
+      "Controller IP for PCIe 6.x",
+      "IDE Security Module",
+      "PHY IP for PCIe 6.x",
+      "Verification IP for PCIe 6.x"
+    ],
+    "related_workflows": [
+      {
+        "name": "Controller IP for PCIe 6.x",
+        "url": "https://www.synopsys.com/designware-ip/interface-ip/pci-express/pcie6-controller.html"
+      },
+      {
+        "name": "IDE Security Module",
+        "url": "https://www.synopsys.com/designware-ip/security-ip/interface-security-modules/security-pcie6-ide.html"
+      },
+      {
+        "name": "PHY IP for PCIe 6.x",
+        "url": "https://www.synopsys.com/designware-ip/interface-ip/pci-express/pcie6-phy.html"
+      },
+      {
+        "name": "Verification IP for PCIe 6.x",
+        "url": "https://www.synopsys.com/verification/verification-ip/pcie.html"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Datasheet",
+        "title": "Synopsys IP for PCIe Datasheet",
+        "url": "https://www.synopsys.com/dw/doc.php/ds/c/dwc_pcie_csds.pdf"
+      },
+      {
+        "type": "Blog",
+        "title": "From Gate‑All‑Around to Complementary FETs: What’s Next in Transistor Scaling",
+        "url": "https://www.synopsys.com/blogs/chip-design/gate-all-around-complementary-fets-whats-next-transistor-scaling.html"
+      },
+      {
+        "type": "Blog",
+        "title": "CXL 4.0 Arrives — Synopsys Unlocks the Next Leap in AI-Scale Memory Connectivity",
+        "url": "https://www.synopsys.com/blogs/chip-design/cxl-4-ip-solution-ai-memory-connectivity.html"
+      },
+      {
+        "type": "White Paper",
+        "title": "Standards-Compliant 112G PHY for Linear Optics: Driving Efficient AI Infrastructure",
+        "url": "https://www.synopsys.com/resources/standards-compliant-112g-phy-for-linear-optics.html"
+      },
+      {
+        "type": "Article",
+        "title": "Securing UALink: Introducing Synopsys UALinkSec\\_200 Security Module",
+        "url": "https://www.synopsys.com/articles/securing-ualink-security-module.html"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-22",
+    "name": "Ansys HFSS",
+    "description": "Multipurpose, full wave 3D electromagnetic (EM) simulation software for designing and simulating high-frequency electronic products such as antennas, components, interconnects, connectors, ICs and PCBs.",
+    "features": [
+      "Signoff-Grade Accuracy",
+      "Silicon-to-System Scale",
+      "Connected Multiphysics Workflows",
+      "Fully Coupled EM System Solver",
+      "Automatic Adaptive Meshing",
+      "Encrypted Design Sharing",
+      "Antenna & RF Analysis",
+      "Chip-package-system Analysis",
+      "Signal Integrity (SI)",
+      "Power Integrity (PI)",
+      "EMI / EMC Analysis",
+      "HPC & Cloud Scaling",
+      "Python Automation APIs"
+    ],
+    "price": null,
+    "image_url": "https://images.ansys.com/is/image/ansys/product-electronics-hfss-dronepackage",
+    "source_url": "https://ansys.synopsys.com/products/electronics/ansys-hfss",
+    "product_id": "ansys-hfss",
+    "portfolio": "Ansys Simulation",
+    "category": "Electronics",
+    "product_family": null,
+    "summary": "Best-In-Class 3D High Frequency Structure Simulation Software",
+    "capabilities": [
+      "Signoff-Grade Accuracy",
+      "Silicon-to-System Scale",
+      "Connected Multiphysics Workflows",
+      "Fully Coupled EM System Solver",
+      "Automatic Adaptive Meshing",
+      "Encrypted Design Sharing",
+      "Antenna & RF Analysis",
+      "Chip-package-system Analysis",
+      "Signal Integrity (SI)",
+      "Power Integrity (PI)",
+      "EMI / EMC Analysis",
+      "HPC & Cloud Scaling",
+      "Python Automation APIs"
+    ],
+    "related_workflows": [
+      {
+        "name": "Antenna Design and Placement",
+        "url": "https://ansys.synopsys.com/applications/antenna-design-and-placement"
+      },
+      {
+        "name": "Autonomous System Validation",
+        "url": "https://ansys.synopsys.com/applications/autonomous-vehicle-validation"
+      },
+      {
+        "name": "Autonomous Sensor Development",
+        "url": "https://ansys.synopsys.com/applications/autonomous-sensor-development"
+      },
+      {
+        "name": "Electromagnetic Interference and Compatibility (EMI/EMC)",
+        "url": "https://ansys.synopsys.com/applications/emi-emc"
+      }
+    ],
+    "resources": [
+      {
+        "type": "Blog",
+        "title": "From Chips to Ships, Solve Them All with HFSS",
+        "url": "https://ansys.synopsys.com/blog/from-chips-to-ships-hfss"
+      },
+      {
+        "type": "Case Study",
+        "title": "ANYWAVES Uses Ansys Simulation Software to Develop Next-Generation Miniature Antennas",
+        "url": "https://ansys.synopsys.com/resource-center/case-study/anywaves-antenna-design"
+      },
+      {
+        "type": "Case Study",
+        "title": "Electromagnetic Simulation Enhancing Connector Development",
+        "url": "https://ansys.synopsys.com/resource-center/case-study/hirose-electric"
+      },
+      {
+        "type": "Application Brief",
+        "title": "Ansys HFSS for Antenna Simulation",
+        "url": "https://ansys.synopsys.com/resource-center/application-brief/ansys-hfss-for-antenna-simulation"
+      }
+    ]
+  },
+  {
+    "id": "synopsys-products-23",
+    "name": "Ansys Icepak",
+    "description": "Ansys Icepak integrates high-fidelity computational fluid dynamics (CFD) and finite element analysis (FEA) solvers to deliver accurate thermal prediction from chip to systems.",
+    "features": [
+      "High-Fidelity Accuracy Everywhere",
+      "Fast, Robust Meshing",
+      "Iterative Thermal Reliability",
+      "Multi-Scale, Multiphysics Insight",
+      "HPC and GPU Enabled",
+      "Liquid Cooling",
+      "MCAD-ECAD Support",
+      "Dynamic Thermal Management",
+      "Electrothermal & Thermal-Mechanical",
+      "DC Joule Heating Analysis",
+      "Thermoelectric Cooler (TEC) Modeling"
+    ],
+    "price": null,
+    "image_url": "https://images.ansys.com/is/image/ansys/product-electronics-icepak-bluechip",
+    "source_url": "https://ansys.synopsys.com/products/electronics/ansys-icepak",
+    "product_id": "ansys-icepak",
+    "portfolio": "Ansys Simulation",
+    "category": "Electronics",
+    "product_family": null,
+    "summary": "Electronics Cooling Simulation Software",
+    "capabilities": [
+      "High-Fidelity Accuracy Everywhere",
+      "Fast, Robust Meshing",
+      "Iterative Thermal Reliability",
+      "Multi-Scale, Multiphysics Insight",
+      "HPC and GPU Enabled",
+      "Liquid Cooling",
+      "MCAD-ECAD Support",
+      "Dynamic Thermal Management",
+      "Electrothermal & Thermal-Mechanical",
+      "DC Joule Heating Analysis",
+      "Thermoelectric Cooler (TEC) Modeling"
+    ],
+    "related_workflows": [
+      {
+        "name": "PCBs, ICs and IC packages",
+        "url": "https://ansys.synopsys.com/applications/pcbs-ics-ic-packages"
+      },
+      {
+        "name": "Electronics Reliability",
+        "url": "https://ansys.synopsys.com/applications/electronics-reliability"
+      },
+      {
+        "name": "Batteries",
+        "url": "https://ansys.synopsys.com/applications/battery"
+      },
+      {
+        "name": "Electric Motors",
+        "url": "https://ansys.synopsys.com/applications/electric-motors"
+      },
+      {
+        "name": "Ansys Icepak & Ansys SIwave",
+        "url": null
+      },
+      {
+        "name": "Ansys Icepak & Ansys Discovery",
+        "url": null
+      },
+      {
+        "name": "Ansys Icepak & Ansys HFSS",
+        "url": null
+      }
+    ],
+    "resources": [
+      {
+        "type": "Case Study",
+        "title": "Creotech Instruments Creates Next-Generation Microsatellites with Multiphysics Simulation",
+        "url": "https://ansys.synopsys.com/resource-center/case-study/creotech"
+      },
+      {
+        "type": "Case Study",
+        "title": "SuperGrid Institute Uses Ansys’ Solutions to Develop Power Electronics Technologies for Future Power Grids",
+        "url": "https://ansys.synopsys.com/resource-center/case-study/supergrid-institute"
+      },
+      {
+        "type": "White Paper",
+        "title": "Low-Voltage Circuit Breaker Analysis Using Ansys Icepak",
+        "url": "https://ansys.synopsys.com/resource-center/white-paper/low-voltage-circuit-breaker-analysis-icepak-mechanical"
+      }
+    ]
+  }
+]
