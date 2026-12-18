@@ -1,0 +1,376 @@
+[
+  {
+    "id": "map-engineering-workflow-1",
+    "name": "Fusion Compiler",
+    "description": "Fusion Compiler features a unique RTL-to-GDSII architecture that enables customers to reimagine what is possible from their designs and take the fast path to achieving maximum differentiation. It delivers superior levels of power, performance and area out-of-the-box, along with industry-best turnaround time.",
+    "features": [
+      "Maximize PPA",
+      "Single Shell",
+      "Golden Signoff"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/Fusion-Compiler-Adaptive-Hyperconvergent-Flow-infographic-v6?qlt=82&ts=1747075699486&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler.html",
+    "solution_area": "EDA",
+    "capability": "Synthesis & Implementation"
+  },
+  {
+    "id": "map-engineering-workflow-2",
+    "name": "Custom Compiler",
+    "description": "Synopsys Custom Compiler™, enabled with Synopsys Multiphysics Fusion™ capabilities, is a modern design environment for full-custom analog, custom digital, RF, and mixed-signal IC design.",
+    "features": [],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/custom-design-platform/custom-compiler.html",
+    "solution_area": "EDA",
+    "capability": "Analog & Custom IC Design"
+  },
+  {
+    "id": "map-engineering-workflow-3",
+    "name": "3DIC Compiler",
+    "description": "The Synopsys 3DIC Compiler platform enables efficient multi-die/advanced package co-design and optimization for 2.5D and 3D multi-die designs. In a single environment, the platform enables analysis-driven feasibility exploration, partitioning, prototyping, and floorplanning for comprehensive full-stack designs.",
+    "features": [
+      "Seamless, in-design, signoff-quality multiphysics solvers for thermal, power integrity, signal integrity, and stress analysis, enabled by Synopsys Multiphysics Fusion capabilities",
+      "Automated high-speed die-to-die routing for UCIe and HBM improves efficiency, signal integrity, and scalability.",
+      "Support for a wide range of advanced packaging technologies, including interposer-based designs, silicon interposer, organic interposer, LSI bridge, fanout, and system-on-wafer, provides flexibility.",
+      "Support for major foundries including TSMC, Samsung, Intel Foundry, GlobalFoundries, Rapidus, and UMC.",
+      "Integration with silicon-proven Synopsys IP streamlines implementation and IP integration.",
+      "Combination of 3DIC Compiler, Synopsys TestMAX and Silicon Lifecycle Management solutions enables test, repair, & analytics functions."
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/3dic-compiler-fig1-1?qlt=82&ts=1759774074176&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/3dic-design.html",
+    "solution_area": "EDA",
+    "capability": "Multi-die Design"
+  },
+  {
+    "id": "map-engineering-workflow-4",
+    "name": "PrimeTime",
+    "description": "The PrimeTime® Suite, enabled with Synopsys Multiphysics Fusion™ capabilities, delivers fast, memory-efficient scalar, distributed, and multicore computing, along with distributed multi-scenario analysis for advanced SoC and multi-die designs. As the industry's trusted golden signoff solution, PrimeTime provides comprehensive timing, signal integrity, power, and variation-aware analysis while incorporating real-world physics effects directly into timing signoff.",
+    "features": [
+      "Fast & Memory-Efficient",
+      "Golden Signoff Solution",
+      "Scalable & Distributed Analysis"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/signoff/primetime.html",
+    "solution_area": "EDA",
+    "capability": "Design Signoff"
+  },
+  {
+    "id": "map-engineering-workflow-5",
+    "name": "VCS",
+    "description": "The Synopsys VCS® functional verification solution is the primary verification solution used by a majority of the world’s top semiconductor companies. VCS provides the industry’s highest performance simulation and constraint solver engines.",
+    "features": [
+      "Industry-Leading Performance & Capacity",
+      "Advanced Simulation Technologies",
+      "Planning, Coverage & Execution Management Native Integration"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/vcs-diagram?qlt=82&ts=1795120532238&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/simulation/vcs.html",
+    "solution_area": "EDA",
+    "capability": "Logic Simulation"
+  },
+  {
+    "id": "map-engineering-workflow-6",
+    "name": "TestMAX",
+    "description": "The Synopsys TestMAX™ family of products offers innovative, next-level test and diagnosis capabilities for all digital, memory and analog portions of a semiconductor device. Unlock new levels of test bandwidth and efficiency with the TestMAX family by leveraging high-speed interfaces common on many designs, including unique capabilities for automotive test and functional safety.",
+    "features": [],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/testmax-family-diagram-web-new?qlt=100&wid=730&ts=1761262433523&fit=constrain&dpr=off",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/test-automation.html",
+    "solution_area": "EDA",
+    "capability": "IC Test"
+  },
+  {
+    "id": "map-engineering-workflow-7",
+    "name": "IC Validator",
+    "description": "Synopsys IC Validator™ physical verification high-performance signoff solution improves productivity for customers at all process nodes, from mature to advanced. Synopsys IC Validator offers the industry’s best distributed processing scalability to over 4,000 CPU cores.",
+    "features": [
+      "Improved Accuracy",
+      "Increased Productivity",
+      "Interoperability"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-verification.html",
+    "solution_area": "EDA",
+    "capability": "Physical Verification"
+  },
+  {
+    "id": "map-engineering-workflow-8",
+    "name": "RedHawk-SC",
+    "description": "Synopsys RedHawk-SC™, power integrity signoff solution, delivers comprehensive voltage drop and electromigration analysis for full-chip and multi-die designs. Enhanced with SigmaAV™, a next-generation voltage analysis technology, RedHawk-SC transforms traditional voltage drop signoff into a root-cause-driven, application-aware workflow to uncover voltage drop scenarios often missed by conventional approaches.",
+    "features": [
+      "Certified Signoff Accuracy",
+      "Fast Full-Chip Analysis",
+      "Comprehensive Coverage",
+      "Multiphysics Fusion"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/rhsc-power-integrity?qlt=82&ts=1764090019224&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/signoff/redhawk-sc.html",
+    "solution_area": "EDA",
+    "capability": "Digital Power Integrity Signoff"
+  },
+  {
+    "id": "map-engineering-workflow-9",
+    "name": "Platform Architect",
+    "description": "Synopsys Platform Architect™ is a SystemC™ standards-based performance and power analysis tool for early SoC architecture exploration and design. Using transaction-level simulation , it reduces design time by predicting and optimizing architecture KPIs. ​",
+    "features": [
+      "Partitioning & Optimization",
+      "Efficient Exploration",
+      "Efficient Collaboration",
+      "Power Optimization"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/platform-architect-schedule-savings-1?qlt=82&ts=1790874809704&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/virtual-prototyping/platform-architect.html",
+    "solution_area": "System",
+    "capability": "SoC Architecture Exploration"
+  },
+  {
+    "id": "map-engineering-workflow-10",
+    "name": "ZeBu",
+    "description": "Synopsys software-defined ZeBu® emulation systems deliver the performance needed to make verification teams and software developers working on the most advanced chips successful. ZeBu emulation systems are modular, allowing users to deploy the capacity needed in a scalable and easily extensible fashion.",
+    "features": [
+      "ZeBu Server 5",
+      "ZeBu-200",
+      "ZeBu EP"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/zebu-200-12f-right-sq?qlt=82&ts=1772676170751&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/emulation.html",
+    "solution_area": "System",
+    "capability": "IC Emulation"
+  },
+  {
+    "id": "map-engineering-workflow-11",
+    "name": "HAPS",
+    "description": "Synopsys software-defined HAPS® prototyping systems accelerate software development, hardware verification, and system validation for everything from IP blocks to complete SoCs.",
+    "features": [
+      "HAPS-200",
+      "HAPS-100"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/prototyping-hero-verification?qlt=82&ts=1762539578798&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/verification/emulation-prototyping/prototyping.html",
+    "solution_area": "System",
+    "capability": "IC Prototyping"
+  },
+  {
+    "id": "map-engineering-workflow-12",
+    "name": "Virtualizer",
+    "description": "Synopsys Virtualizer™ is a tool suite that enables the creation of virtual prototypes of target hardware allowing developers to develop, test, and debug unmodified software binaries. The output of Virtualizer is a Synopsys Virtualizer Development Kit (VDK).",
+    "features": [
+      "Comprehensive Library",
+      "Architecture Support",
+      "Native Execution",
+      "Multi-Core Support",
+      "I/O Connectivity",
+      "Cloud Scalability",
+      "DevOps Integration",
+      "Automated Regression"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/verification/virtual-prototyping/virtualizer.html",
+    "solution_area": "System",
+    "capability": "Virtual Prototyping"
+  },
+  {
+    "id": "map-engineering-workflow-13",
+    "name": "Synplify",
+    "description": "Synplify® FPGA synthesis software is the industry standard for producing high-performance and cost-effective FPGA designs. Synplify software supports the latest VHDL and Verilog language constructs including SystemVerilog and VHDL-2008/2019.",
+    "features": [
+      "Industry Leader in FPGA Synthesis",
+      "Multi-vendor Support",
+      "Safety & Reliability",
+      "Best in Synthesis Strategies"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/fpga-platform-wp-fig5?qlt=82&ts=1711643897219&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/fpga-based-design/synplify.html",
+    "solution_area": "System",
+    "capability": "Complete FPGA Flow"
+  },
+  {
+    "id": "map-engineering-workflow-14",
+    "name": "Multiphysics",
+    "description": "As semiconductor designs push into advanced nodes, higher power densities, and complex multi-die designs, traditional single domain design approaches are no longer sufficient. Multiphysics Fusion™ integrates silicon design automation with high fidelity multiphysics analysis—spanning electrical, thermal, electromagnetic, and mechanical effects—to help engineering teams design with confidence at leading-edge complexity.",
+    "features": [
+      "Accurate Timing Under Real Operating Conditions",
+      "Signoff-accurate Multiphysics Closure with PPA-optimized Convergence",
+      "Unified Analysis for 2D, 2.5D, and 3DIC Packaging",
+      "Multiphysics Accurate Analysis for RF and Analog and Mixed Signal Innovation"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/multi-view-ir-drop-heat-map-in-3dic-compiler-1?qlt=82&ts=1781195678670&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/multiphysics-fusion.html",
+    "solution_area": "System",
+    "capability": "3DIC Package Analysis"
+  },
+  {
+    "id": "map-engineering-workflow-15",
+    "name": "HFSS",
+    "description": "Ansys HFSS is industry‑trusted full‑wave 3D electromagnetic software used to validate and sign off complex electronic designs. Engineers rely on HFSS to analyze antennas, RF and microwave components, IC packages, PCBs, and full systems—leveraging connected, multiphysics workflows that enable system‑aware design from silicon through final system verification.",
+    "features": [
+      "Antenna & RF Analysis",
+      "Chip-package-system Analysis",
+      "Signal Integrity (SI)",
+      "Power Integrity (PI)",
+      "EMI / EMC Analysis",
+      "Fully Coupled EM",
+      "Adaptive EM Meshing",
+      "Multiphysics AEDT Platform",
+      "Streamlined Setup & Analysis",
+      "HPC & Cloud Scaling",
+      "Python Automation APIs"
+    ],
+    "price": null,
+    "image_url": "https://images.ansys.com/is/image/ansys/product-electronics-hfss-dronepackage",
+    "source_url": "https://ansys.synopsys.com/products/electronics/ansys-hfss",
+    "solution_area": "System",
+    "capability": "EM Analysis"
+  },
+  {
+    "id": "map-engineering-workflow-16",
+    "name": "Icepak",
+    "description": "Ansys Icepak integrates high‑fidelity computational fluid dynamics (CFD) and finite element analysis (FEA) solvers to deliver accurate thermal prediction from chip to systems, reducing risk and ensuring reliable performance in high‑density, AI‑driven electronics and data centers.",
+    "features": [
+      "HPC and GPU Enabled",
+      "Customization and Automation",
+      "Liquid Cooling",
+      "Varying Flow and Power ROM",
+      "MCAD-ECAD Support",
+      "Dynamic Thermal Management",
+      "Network Modeling",
+      "Parametrics and Optimization",
+      "Electrothermal & Thermal-Mechanical",
+      "DC Joule Heating Analysis",
+      "Solar Radiation",
+      "Extensive Libraries for Thermal"
+    ],
+    "price": null,
+    "image_url": "https://images.ansys.com/is/image/ansys/2020-12-icepak-capability-1",
+    "source_url": "https://ansys.synopsys.com/products/electronics/ansys-icepak",
+    "solution_area": "System",
+    "capability": "Thermal Analysis"
+  },
+  {
+    "id": "map-engineering-workflow-17",
+    "name": "Interface IP",
+    "description": "Synopsys provides the industry’s broadest portfolio of complete, silicon-proven IP solutions, with leading power, performance, area, and security, for the most widely used interfaces such as PCI Express®, CXL, UALink, USB, Ethernet, DDR, HBM, Die-to-Die, CCIX, MIPI, and HDMI.",
+    "features": [],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/interface-ip.html",
+    "solution_area": "IP",
+    "capability": "PCIe, DDR, MIPI, USB..."
+  },
+  {
+    "id": "map-engineering-workflow-18",
+    "name": "Foundation IP",
+    "description": "Backed by the broadest foundry coverage, accelerated availability at new nodes, best-in-class power, performance, and area (PPA), and expert support, Synopsys Foundation IP ensures reliable integration and enables early silicon validation — helping teams avoid re-spins and accelerate yield ramp. Optimized for power-efficient, low-voltage operation and manufacturability, it enables efficient scaling across nodes for HPC/data center, edge AI, automotive, and a broad range of applications.",
+    "features": [
+      "Faster, More Predictable Tape-Out",
+      "First-Pass Silicon Success",
+      "Confident Scaling, Lower TCO"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/memories-logic-libraries.html",
+    "solution_area": "IP",
+    "capability": "Logic, Memory, IO..."
+  },
+  {
+    "id": "map-engineering-workflow-19",
+    "name": "Security IP",
+    "description": "Synopsys offers a comprehensive portfolio of highly integrated and certified security IP solutions designed to address evolving cyber threats, time and cost constraints, and regulatory compliance.",
+    "features": [
+      "Hardware Security Modules with Root of Trust",
+      "Physical Unclonable Function (PUF)",
+      "Cryptography IP / PQC",
+      "Security Protocol Accelerators",
+      "Interface Security Modules"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/security-ip.html",
+    "solution_area": "IP",
+    "capability": "RoT, Crypto/PQC, PUF, I/F Sec., SPAcc"
+  },
+  {
+    "id": "map-engineering-workflow-20",
+    "name": "SoC Infrastructure IP",
+    "description": "Synopsys provides the essential SoC infrastructure IP for design and verification. The Synopsys Library includes datapath IP, and AMBA On-Chip Bus fabric and microcontrollers for standard bus interfaces.",
+    "features": [
+      "Synopsys Library",
+      "Datapath/Building Block",
+      "AMBA",
+      "Microcontrollers",
+      "Verification IP",
+      "Foundation Cores"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/designware-ip/soc-infrastructure-ip.html",
+    "solution_area": "IP",
+    "capability": "AMBA, Foundation, VIP..."
+  },
+  {
+    "id": "map-engineering-workflow-21",
+    "name": "SLM IP",
+    "description": "The Synopsys SLM PVT IP portfolio includes process detector, voltage monitor, glitch detector, power on reset/brown out reset, temperature sensor, distributed temperature sensor, catastrophic temperature sensor and thermal diode.",
+    "features": [
+      "Real-time, highly granular thermal mapping across the die",
+      "IR drop analysis",
+      "Continuous energy and power optimization (DVFS, AVS support)",
+      "Process spread measurement during test phase",
+      "Per-chip optimization for power and speed performance",
+      "Age monitoring of silicon during device lifecycle",
+      "Predictive reliability for extended SoC lifetime"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/r-pvt-monitor-ip-fig1?qlt=82&ts=1759260922605&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/silicon-lifecycle-management/environmental-monitors/slm-pvt-monitor-ip.html",
+    "solution_area": "IP",
+    "capability": "In-Chip Monitor IP"
+  },
+  {
+    "id": "map-engineering-workflow-22",
+    "name": "Verification IP",
+    "description": "Synopsys® Verification IP (VIP) provides verification engineers access to the industry's latest protocols, interfaces and memories required to verify their SoC designs. Deployed across thousands of projects, Synopsys VIP supports Arm® AMBA®, CCIX, Ethernet, MIPI®, PCIe®, USB, DRAM and FLASH memory, automotive, display, storage, and other BUS/interface protocols.",
+    "features": [
+      "100% Native SystemVerilog/UVM",
+      "Built-In Verification Plans & Coverage",
+      "Source Code Test Suites",
+      "Support Latest Protocol Specs"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.synopsys.com/verification/verification-ip.html",
+    "solution_area": "IP",
+    "capability": "AMBA, Ethernet, MIPI..."
+  },
+  {
+    "id": "map-engineering-workflow-23",
+    "name": "SMS IP",
+    "description": "Synopsys SMS IP is a comprehensive, integrated test, repair and diagnostics solution that supports repairable or non-repairable embedded memories across any foundry or process node.",
+    "features": [
+      "Faster Validation",
+      "Advanced Diagnostics",
+      "Seamless Integration",
+      "IoT Ready",
+      "Error Protection",
+      "Automotive Safety"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/slm-sms-ip-fig1?qlt=82&ts=1756244074038&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/implementation-and-signoff/test-automation/synopsys-ip-sms.html",
+    "solution_area": "IP",
+    "capability": "STAR Memory System IP"
+  }
+]
