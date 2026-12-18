@@ -1,0 +1,1057 @@
+[
+  {
+    "id": "synopsys-solutions-1",
+    "name": "AI Infrastructure",
+    "description": "Achieve first-pass silicon success wherever you are in your AI chip development journey.",
+    "features": [],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/ai-chips-thumbnail?qlt=82&ts=1784305437162&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/ai/ai-chip-development.html",
+    "solution_id": "ai-chip-development",
+    "industry": "AI Infrastructure",
+    "technology": null,
+    "summary": "Wherever you are in your AI chip development journey, trust Synopsys to help you achieve first-pass silicon success.",
+    "engineering_scope": [
+      "Architecture Exploration",
+      "Early Software Development",
+      "Silicon Front and Back-End",
+      "Advanced Packaging and Multi-Die Design",
+      "Security IP Solutions",
+      "Silicon Lifecycle Management"
+    ],
+    "benefits": [],
+    "workflow_elements": [
+      "Architecture Exploration",
+      "Early Software Development",
+      "Silicon Front-End",
+      "Silicon Back-End",
+      "Advanced Packaging and Multi-Die Design",
+      "Security IP",
+      "Silicon Lifecycle Management"
+    ],
+    "related_products": [
+      "Platform Architect",
+      "Data Center IP Solutions",
+      "Virtualizer",
+      "ZeBu Cloud",
+      "ZeBu",
+      "HAPS",
+      "Synopsys.ai",
+      "VCS",
+      "Verdi",
+      "VC Spyglass",
+      "VC Formal",
+      "HBM IP",
+      "DDR/LPDDR",
+      "PCIe",
+      "Ultra Ethernet IP",
+      "Synopsys Cloud",
+      "RTL Architect",
+      "Design Compiler",
+      "Fusion Compiler",
+      "IC Compiler II",
+      "DSO.ai",
+      "PrimeTime",
+      "PrimeShield",
+      "PrimeClosure",
+      "StarRC",
+      "IC Validator",
+      "NanoTime",
+      "ESP",
+      "Multi-Die",
+      "3DIC Compiler",
+      "Security IP",
+      "Silicon Lifecycle Management"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "AI Infrastructure"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-2",
+    "name": "Aerospace & Government",
+    "description": "Automate mission-critical silicon, software & optics development.",
+    "features": [
+      "Better QoR & Faster Development",
+      "DMEA Accredited Services",
+      "Rad-tolerant, Safe & Secure Designs",
+      "Solutions for Longevity & Reliability"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/aerospace-defense?qlt=82&ts=1786086400566&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/aerospace-government.html",
+    "solution_id": "aerospace-government",
+    "industry": "Aerospace & Government",
+    "technology": null,
+    "summary": "Synopsys enables Aerospace and Defense companies to build and deploy advanced systems that exceed mission requirements and address challenging application demands, including security, safety, longevity and reliability in harsh environments with low size, weight and power (SWaP) from sea to space. Synopsys is a US DoD trusted design service supplier through our subsidiary FirstPass Engineering.",
+    "engineering_scope": [
+      "Solutions for Extreme Environments",
+      "Fault-tolerant Design",
+      "Lower SWaP with 3DIC and Multi-Physics",
+      "Create and Validate Digitally",
+      "Government Research"
+    ],
+    "benefits": [
+      "Better QoR & Faster Development: Comprehensive solutions for silicon, chiplets, FPGAs, & AI optimization",
+      "DMEA Accredited Services: US DoD trusted silicon design from architecture to tapeout",
+      "Rad-tolerant, Safe & Secure Designs: Tools, IP, & services for critical systems in extreme environments",
+      "Solutions for Longevity & Reliability: High-quality IP, SLM, & AI for reliable, long-life systems"
+    ],
+    "workflow_elements": [
+      "Comprehensive A&D Design Services",
+      "AI Optimized Design",
+      "Verify for A&D Challenges",
+      "Silicon to Software Development",
+      "Design Reuse with Semiconductor IP",
+      "Digital and Analog Design",
+      "System Modeling and Verification",
+      "Silicon Manufacturing",
+      "Silicon Lifecycle Management"
+    ],
+    "related_products": [
+      "DSO.ai",
+      "Synopsys IP",
+      "Interface IP",
+      "Security IP",
+      "AMS Simulation",
+      "FPGA Synthesis",
+      "Virtual Prototyping",
+      "Saber",
+      "Simulation",
+      "Mask Synthesis",
+      "Mask Data Preparation",
+      "Yield Management",
+      "TCAD",
+      "High-Speed Access & Test",
+      "Silicon.da"
+    ],
+    "services": [
+      "DMEA Accredited Services (US DoD trusted silicon design from architecture to tapeout)",
+      "Comprehensive A&D Design Services via subsidiary FirstPass Engineering, a DMEA accredited trusted supplier",
+      "Design Services"
+    ],
+    "applicable_industries": [
+      "Aerospace & Government"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-3",
+    "name": "Automotive",
+    "description": "Create & own your automotive innovation, from software to silicon.",
+    "features": [],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/automotive?qlt=82&ts=1786086418016&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/automotive.html",
+    "solution_id": "automotive",
+    "industry": "Automotive",
+    "technology": null,
+    "summary": "Synopsys accelerates innovation at automotive OEMs and Tier 1s with silicon to systems design solutions. Synopsys’ automotive solution enables hardware/software co-design to meet E/E, ECU, and SoC architecture requirements and expedites software development to reduce time to market while improving software quality with test automation. In addition, the solution ensures reliability by monitoring and analyzing critical silicon failures in-field throughout silicon lifecycle. Our comprehensive automotive-grade IP, virtual prototyping, design and verification, and silicon lifecycle management technologies help you create safe, secure, reliable, and high-quality software-defined vehicles.",
+    "engineering_scope": [
+      "Co-design HW/SW to Meet SoC, ECU, and E/E Architecture Requirements",
+      "Accelerate Software Development, Automate Software & System Testing",
+      "Monitor and Predict Silicon Lifecycle In-Field",
+      "Synopsys AI-Enabled Automotive Solution"
+    ],
+    "benefits": [],
+    "workflow_elements": [
+      "Virtual Prototyping and Emulation Solutions",
+      "Automotive Testing and Validation Solutions",
+      "Design and Implementation Solutions",
+      "AI and Cloud Solutions"
+    ],
+    "related_products": [
+      "Platform Architect",
+      "Automotive IP",
+      "Multi-Die System",
+      "FuSa & Security",
+      "Silver",
+      "Virtualizer",
+      "Saber",
+      "VDK for Automotive",
+      "TPT - Test Automation",
+      "Silicon Lifecycle Management",
+      "Silicon.da",
+      "ZeBu",
+      "HAPS",
+      "Synopsys.ai",
+      "Synopsys Cloud"
+    ],
+    "services": [
+      "Consultation from automotive industry experts"
+    ],
+    "applicable_industries": [
+      "Automotive"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-4",
+    "name": "HPC & Data Center",
+    "description": "Promoting innovation with the industry’s most comprehensive HPC & data center solution.",
+    "features": [
+      "Balance Power and Performance",
+      "Connect Hardware and Software Development",
+      "Bring Physical Effects into Design Decisions"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/cloud-data-center-917505146-1600x960?qlt=82&ts=1786086433782&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/hpc-data-center.html",
+    "solution_id": "hpc-data-center",
+    "industry": "HPC & Data Center",
+    "technology": null,
+    "summary": "AI and HPC workloads increase demands on compute, connectivity, memory, and power. To meet them, teams need to consider architecture, silicon IP, advanced packaging, verification, and software together. Synopsys connects design and implementation, IP, verification, and virtual prototyping in a silicon-to-software workflow. This helps teams evaluate trade-offs earlier and carry design intent through development.",
+    "engineering_scope": [
+      "Early Architecture Exploration",
+      "Silicon-Proven IP Portfolio",
+      "Silicon IP for Rack-Scale AI",
+      "Multi-Die Solution",
+      "Verification Software",
+      "Hardware-Assisted Verification",
+      "Software Development & System Validation",
+      "Hardware Security",
+      "Silicon Lifecycle Management",
+      "Connected Data Center Engineering"
+    ],
+    "benefits": [
+      "Balance Power and Performance: Explore architectures and implementation choices against your targets for power, performance, area, and latency.",
+      "Connect Hardware and Software Development: Use architecture exploration, virtual prototyping, emulation, and verification to evaluate designs and develop software before silicon is available.",
+      "Bring Physical Effects into Design Decisions: Evaluate electrical, thermal, and mechanical behavior alongside silicon and package design to understand interactions across the system."
+    ],
+    "workflow_elements": [
+      "Keep Compute Gains in Balance",
+      "Plan Capacity Around Power and Cooling",
+      "Design for Reliability Across the Lifecycle"
+    ],
+    "related_products": [
+      "Fusion Compiler",
+      "Synopsys DSO.ai",
+      "Synopsys 3DIC Compiler Platform",
+      "Silicon IP for AI and HPC",
+      "Synopsys Multi-Die Solution",
+      "Synopsys VCS",
+      "Synopsys VC Formal",
+      "Emulation and Prototyping (ZeBu and HAPS)",
+      "Silicon Lifecycle Management",
+      "Synopsys Virtualizer and Virtualizer Development Kits"
+    ],
+    "services": [
+      "IP subsystems and design services for AI and HPC SoCs"
+    ],
+    "applicable_industries": [
+      "HPC & Data Center",
+      "AI",
+      "Servers",
+      "Networking",
+      "Storage",
+      "Edge computing",
+      "Visual computing"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-5",
+    "name": "Internet of Things",
+    "description": "Address evolving requirements for processing power, energy & security.",
+    "features": [],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/smart-everything-iot-homepage?qlt=82&ts=1786086481311&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/iot.html",
+    "solution_id": "iot",
+    "industry": "Internet of Things",
+    "technology": null,
+    "summary": "The Internet of Things (IoT) connects over 25 billion devices today, and this number continues to grow rapidly. At Synopsys, we help you meet the evolving demands for processing power and energy efficiency—key factors for IoT growth.",
+    "engineering_scope": [
+      "Meeting IoT Demands with Powerful Chip Technology",
+      "Design Smart IoT Devices with Synopsys' Leading Silicon-Proven IP"
+    ],
+    "benefits": [],
+    "workflow_elements": [
+      "Wired and wireless interface IP",
+      "Data converters",
+      "Low-power embedded memories",
+      "Analog IP",
+      "Energy-efficient processors",
+      "Integrated IP subsystems"
+    ],
+    "related_products": [
+      "Synopsys Silicon IP"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "Internet of Things",
+      "Smart homes",
+      "Industrial robotics",
+      "Connected vehicles",
+      "Smart cities",
+      "Wearables"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-6",
+    "name": "Medical",
+    "description": "Ensure medical devices and applications meet patient expectations and comply with regulations.",
+    "features": [
+      "Longstanding Collaboration",
+      "Certified Solutions",
+      "State-of-the-Art Technology"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/medical-3d-printing?qlt=82&ts=1786086521592&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/medical.html",
+    "solution_id": "medical",
+    "industry": "Medical",
+    "technology": null,
+    "summary": "Achieve your unique application demands for medical, healthcare and life sciences.",
+    "engineering_scope": [
+      "3D Medical Image Processing"
+    ],
+    "benefits": [
+      "Longstanding Collaboration: Partner with a leader that understands medical manufacturer needs.",
+      "Certified Solutions: Ensure medical devices & applications meet patient expectations & comply with regulations.",
+      "State-of-the-Art Technology: Industry leading technologies that achieve application demands."
+    ],
+    "workflow_elements": [
+      "Patient-specific analysis",
+      "Medical device design",
+      "3D printing",
+      "Pre-surgical planning"
+    ],
+    "related_products": [
+      "Simpleware ScanIP Medical"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "Medical",
+      "Healthcare",
+      "Life sciences"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-7",
+    "name": "Manufacturing",
+    "description": "Early process development, advanced lithography and yield management.",
+    "features": [
+      "Increased Efficiency",
+      "Improved Quality",
+      "Reduced Cost"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/silicon-wafer-5?qlt=82&ts=1784305897787&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/manufacturing.html",
+    "solution_id": "manufacturing",
+    "industry": "Manufacturing",
+    "technology": null,
+    "summary": "Synopsys is a leading provider of software solutions for silicon manufacturing and silicon lifecycle management. Our manufacturing portfolio includes solutions for TCAD, Mask Synthesis, and Manufacturing Analytics. Using advanced techniques in AI/ML and big data, Synopsys enables its customers to reap the benefits of Industry 4.0. The smart manufacturing solutions from Synopsys are built upon Synopsys’ extensive expertise in IC design, mask synthesis, process modeling, on-chip test and monitoring techniques and cloud-based data analytics.",
+    "engineering_scope": [
+      "TCAD",
+      "Mask Solutions",
+      "QuantumATK",
+      "Manufacturing Analytics"
+    ],
+    "benefits": [
+      "Increased Efficiency: First Time Right.",
+      "Improved Quality: Maximize quality with actionable insights.",
+      "Reduced Cost: Fastest path from technology development to high volume manufacturing."
+    ],
+    "workflow_elements": [
+      "TCAD",
+      "QuantumATK",
+      "Mask Solutions",
+      "Manufacturing Analytics"
+    ],
+    "related_products": [
+      "TCAD",
+      "QuantumATK",
+      "Proteus",
+      "MDP",
+      "S-Litho",
+      "S-Metro",
+      "Silicon WorkBench",
+      "Silicon.da",
+      "Avalon"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "Manufacturing"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-8",
+    "name": "Memory",
+    "description": "Shift left with the industry’s most complete, end-to-end development flow.",
+    "features": [
+      "Achieve Better PPA, Faster",
+      "Deliver Safe and Reliable Designs",
+      "Shift Left to Rapidly Customize"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/memory-center-left-1200x675?qlt=82&ts=1786086547297&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/memory.html",
+    "solution_id": "memory",
+    "industry": "Memory",
+    "technology": null,
+    "summary": "Every electronic system with an on-and-off switch relies on memory. From IoT to automotive and AI, each of these applications thrives on high memory bandwidth, fast throughput, and low latency. In a landscape marked by hyper-convergence, hyper-customization, digitization, and stringent reliability requirements, developing these solutions is more challenging than ever. Synopsys is here to help you shift left for faster turnaround times with the industry’s most complete, end-to-end solutions for memory development.",
+    "engineering_scope": [
+      "Meet PPA Demands in a Hyper-Convergent Era",
+      "Quell Reliability Issues from the Start",
+      "Achieve Faster Turnaround Times for Hyper-Customized Designs"
+    ],
+    "benefits": [
+      "Achieve Better PPA, Faster: Fast and accurate technology pathfinding, PDK generation, and design PPA assessments",
+      "Deliver Safe and Reliable Designs: High performance safety and reliability verification across product lifecycle",
+      "Shift Left to Rapidly Customize: Faster simulation, “digitized” design implementation, and faster signoff TAT"
+    ],
+    "workflow_elements": [
+      "Why DTCO Matters",
+      "Improve Reliability",
+      "Shift Left"
+    ],
+    "related_products": [],
+    "services": [],
+    "applicable_industries": [
+      "Memory"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-9",
+    "name": "Mobile/5G",
+    "description": "Unleash bandwidth and harness security for a 5G world.",
+    "features": [],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/smart-everything-5g-no-overlay?qlt=82&ts=1786086565862&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/5g.html",
+    "solution_id": "5g",
+    "industry": "Mobile/5G",
+    "technology": null,
+    "summary": "From smart phones to entire cities, 5G will power the future. With Synopsys technology, you can build advanced chipsets, telecommunication, and network infrastructure that meet 5G speed, bandwidth, and data throughput requirements. And you can secure the applications that access your personal data over the 5G network.",
+    "engineering_scope": [
+      "Unleash Bandwidth and Harness Security for a 5G World",
+      "Designing RF ICs for 5G"
+    ],
+    "benefits": [],
+    "workflow_elements": [],
+    "related_products": [
+      "5G RF Design Solutions"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "Mobile/5G"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-10",
+    "name": "Photonic Solutions",
+    "description": "Best-in-class photonic design solutions and scalable platform for enabling full electric-photonic co-design.",
+    "features": [],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/blog-silicon-photonics?qlt=82&ts=1784305867497&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/photonic-solutions.html",
+    "solution_id": "photonic-solutions",
+    "industry": "Photonic Solutions",
+    "technology": null,
+    "summary": "Empowering photonic innovations from concept to manufacturing. Synopsys OptoCompiler is the industry’s first unified electronic and photonics design platform for fast, flexible photonic IC design. Note from the page: Synopsys’ Optical Solutions Group has been acquired by Keysight.",
+    "engineering_scope": [
+      "Photonic Integrated Circuits",
+      "Photonic Systems"
+    ],
+    "benefits": [],
+    "workflow_elements": [],
+    "related_products": [
+      "Synopsys OptoCompiler",
+      "Synopsys OptSim"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "Photonic Solutions",
+      "Communication Systems",
+      "5G",
+      "Radio-over-fiber networks",
+      "Microwave photonics",
+      "AR/VR",
+      "Quantum computing",
+      "LiDAR",
+      "Chemical sensing",
+      "Spectroscopy"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-11",
+    "name": "Physical AI",
+    "description": "Synopsys enables physical AI with multiphysics simulation and validation.",
+    "features": [
+      "Generate Physics-Accurate Synthetic Data at Scale",
+      "Accelerate Robotics from Sensor to Actuator",
+      "Validate Autonomous Systems Before Deployment",
+      "Deliver Trusted AI for Mission-Critical Applications",
+      "Optimize Industrial Systems with Learning Digital Twins",
+      "Safety & Security"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/physical-ai-social-share?qlt=82&ts=1784305875450&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/ai/physical-ai.html",
+    "solution_id": "physical-ai",
+    "industry": "Physical AI",
+    "technology": null,
+    "summary": "Physical AI embeds intelligence into machines that sense, interpret, decide, and act in the physical world—from autonomous vehicles and industrial robots to aerospace systems and medical devices. Unlike traditional automation, these systems must adapt to dynamic real-world conditions, making reliability, predictability, and validation essential. Synopsys delivers a simulation-first path for Physical AI, combining 50 years of Ansys physics-based engineering simulation expertise with 40 years of Synopsys silicon-to-systems leadership to help teams train, test, and validate intelligent systems before deployment.",
+    "engineering_scope": [
+      "High-Fidelity Multiphysics Modeling for AI Training",
+      "Physics-Grounded Digital Twins for Continuous Validation",
+      "Silicon-to-Systems Design for Edge AI Hardware",
+      "Silicon IP for Physical AI Systems"
+    ],
+    "benefits": [
+      "Generate Physics-Accurate Synthetic Data at Scale: Scale AI training with high-fidelity synthetic datasets.",
+      "Accelerate Robotics from Sensor to Actuator: Design and validate intelligent robots faster with simulation.",
+      "Validate Autonomous Systems Before Deployment: Close the Sim-to-Real gap with digital twins and testbeds.",
+      "Deliver Trusted AI for Mission-Critical Applications: Build explainable AI grounded in first-principles physics.",
+      "Optimize Industrial Systems with Learning Digital Twins: Deploy digital twins that learn, predict, and optimize.",
+      "Safety & Security: Secure Physical AI with hardware-rooted protection using security IP."
+    ],
+    "workflow_elements": [
+      "End-to-End Robotics Simulation from Design to Deployment",
+      "AI-Enabled in Silico Modeling for Cardiovascular Systems",
+      "Physics-Based Sensor Simulation for Autonomous Vehicles"
+    ],
+    "related_products": [
+      "Ansys AVxcelerate Sensors",
+      "Ansys Speos",
+      "Ansys ModelCenter",
+      "Ansys SimAI",
+      "Ansys Maxwell",
+      "Ansys HFSS",
+      "Ansys optiSLang",
+      "Ansys GeomAI",
+      "Ansys Digital Twin",
+      "Ansys Icepak",
+      "Ansys Fluent",
+      "Synopsys Platform Architect",
+      "Synopsys SpyGlass Power",
+      "Ansys Sherlock",
+      "Synopsys ZeBu Empower",
+      "Synopsys RedHawk-SC",
+      "Ansys Mechanical",
+      "Ansys Motor-CAD",
+      "Ansys Zemax OpticStudio",
+      "Ansys SCADE Suite",
+      "Ansys Motion",
+      "Ansys Lumerical INTERCONNECT",
+      "Ansys Twin Builder",
+      "Ansys LS-DYNA",
+      "UCIe IP Solutions",
+      "Ethernet IP Solutions",
+      "DDR and LPDDR IP Solutions",
+      "MIPI IP Solutions",
+      "PCI Express IP Solutions",
+      "Security IP Solutions"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "Automotive",
+      "Aerospace",
+      "Defense",
+      "Healthcare",
+      "Manufacturing",
+      "Robotics",
+      "Energy"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-12",
+    "name": "AI & Machine Learning",
+    "description": "Increase silicon performance & accelerate AI chip design, implementation & verification.",
+    "features": [
+      "Built for Optionality",
+      "Context Intelligence",
+      "Advanced Security & Data Management",
+      "Optimized for Efficiency"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/ai-961970568-1600x960?qlt=82&ts=1786391671010&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/ai.html",
+    "solution_id": "ai",
+    "industry": null,
+    "technology": "AI & Machine Learning",
+    "summary": "Synopsys provides the industry's broadest and deepest portfolio of AgentEngineer™ solutions, domain-specific long-horizon agents built on the open and secure Synopsys Autopilot™ Platform. Together they help engineering teams accelerate productivity, improve design quality, and achieve faster closure across silicon-to-systems workflows. Spanning verification, system validation, implementation, analog mixed-signal (AMS), manufacturing, and simulation and analysis workflows, AgentEngineer solutions help engineering teams move beyond AI-assisted design toward autonomous engineering.",
+    "engineering_scope": [
+      "Agentic AI",
+      "AI-powered EDA",
+      "Generative AI",
+      "Physical AI"
+    ],
+    "benefits": [
+      "Built for Optionality: Choice across infrastructure, tools, models, data, agents, and workflows",
+      "Context Intelligence: Engineering expertise, skills, and memory for smarter autonomy",
+      "Advanced Security & Data Management: Protects IP through flexible deployment, access, and guardrails",
+      "Optimized for Efficiency: Better outcomes with fewer tokens and lower latency"
+    ],
+    "workflow_elements": [
+      "AI Solutions for Digital Design Engineers",
+      "AI Solutions for Analog Design & Mixed Signal (AMS) Engineers",
+      "AI Solutions for Verification Engineers",
+      "AI Solutions for System Architects",
+      "AI Solutions for DFT Engineers",
+      "AI Solutions for Process and Yield Engineers"
+    ],
+    "related_products": [
+      "DSO.ai",
+      "Design.da",
+      "Formality",
+      "Fusion Compiler",
+      "IC Compiler II",
+      "PrimeTime",
+      "PrimeShield",
+      "RTL Architect",
+      "ASO.ai",
+      "PrimeSim",
+      "PrimeWave",
+      "PrimeLib",
+      "VSO.ai",
+      "VC Formal",
+      "Verdi",
+      "VCS",
+      "VC SpyGlass",
+      "3DSO.ai",
+      "TSO.ai",
+      "TestMAX DFT",
+      "TestMAX ATPG",
+      "Silicon.da",
+      "Avalon"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "AI Chip Development",
+      "HPC & Data Center",
+      "Multi-Die",
+      "Automotive"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-13",
+    "name": "Cloud",
+    "description": "Fast, secure & efficient path to accelerate your cloud journey.",
+    "features": [
+      "Improve Your Project Schedule with Access to Unlimited EDA Licenses by-the-Minute",
+      "Committed to Safeguarding Your Data Against Unauthorized Access",
+      "Purchase and Deploy EDA Licenses with a Few Clicks in a Self-serve Portal",
+      "Rapid Setup with Secure, Pre-configured, Customizable SaaS Environment",
+      "Easy, Flexible and Secure Emulation with ZeBu Cloud"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/cloud-icon-image-1600x960?qlt=82&ts=1786391678035&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/cloud.html",
+    "solution_id": "cloud",
+    "industry": null,
+    "technology": "Cloud",
+    "summary": "Synopsys Cloud is a chip design automation platform that enables you to manage and access EDA licenses instantly from on-premises or from the cloud. Synopsys Cloud offers a unique FlexEDA business model with patented license management automation and metering service that allows designers to scale EDA workloads with extreme flexibility. It also features a Synopsys-managed SaaS infrastructure option that delivers a comprehensive EDA design environment.",
+    "engineering_scope": [
+      "Improve Your Project Schedule with Access to Unlimited EDA Licenses by-the-Minute",
+      "Committed to Safeguarding Your Data Against Unauthorized Access",
+      "Purchase and Deploy EDA Licenses with a Few Clicks in a Self-serve Portal",
+      "Rapid Setup with Secure, Pre-configured, Customizable SaaS Environment",
+      "Easy, Flexible and Secure Emulation with ZeBu Cloud"
+    ],
+    "benefits": [
+      "Improve Your Project Schedule with Access to Unlimited EDA Licenses by-the-Minute",
+      "Committed to Safeguarding Your Data Against Unauthorized Access",
+      "Purchase and Deploy EDA Licenses with a Few Clicks in a Self-serve Portal",
+      "Rapid Setup with Secure, Pre-configured, Customizable SaaS Environment",
+      "Easy, Flexible and Secure Emulation with ZeBu Cloud"
+    ],
+    "workflow_elements": [
+      "Pre-defined Analog flow",
+      "Pre-defined Digital flow",
+      "Pre-defined Verification flow",
+      "Pre-defined Photonics flow"
+    ],
+    "related_products": [
+      "FlexEDA",
+      "Synopsys.ai Copilot",
+      "ZeBu Cloud"
+    ],
+    "services": [
+      "Fully automated license management service with license server auto-scaling",
+      "Startup Program: free access to tools & infrastructure on Synopsys Cloud",
+      "Free Trial"
+    ],
+    "applicable_industries": []
+  },
+  {
+    "id": "synopsys-solutions-14",
+    "name": "DTCO",
+    "description": "Enable efficient evaluation of new transistor architectures & materials.",
+    "features": [
+      "Accurate Simulations",
+      "Realistic Evaluations",
+      "Variation-Aware Models"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/home-dtco-605x363-en?qlt=82&ts=1786391684515&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/manufacturing/tcad/dtco.html",
+    "solution_id": "dtco",
+    "industry": null,
+    "technology": "DTCO",
+    "summary": "Design Technology Co-Optimization (DTCO) is a methodology that helps semiconductor fabs reduce cost and time-to-market in advanced process development. The Synopsys DTCO Solution enables the efficient evaluation and down-selection of new transistor architectures, materials and other process options using power, performance and area (PPA) design metrics.",
+    "engineering_scope": [
+      "Reduce Process Development Time and Cost"
+    ],
+    "benefits": [
+      "Accurate Simulations: Simulate materials and processes before wafers are ready.",
+      "Realistic Evaluations: Evaluate process options in real design contexts.",
+      "Variation-Aware Models: Model variation effects on timing and power for reliability."
+    ],
+    "workflow_elements": [
+      "TCAD",
+      "SiliconSmart",
+      "Mask Solutions",
+      "Chip Design"
+    ],
+    "related_products": [
+      "Proteus Mask Synthesis",
+      "Sentaurus Lithography",
+      "QuantumATK",
+      "Sentaurus TCAD",
+      "Process Explorer",
+      "Mystic",
+      "SiliconSmart",
+      "HSPICE",
+      "IC Compiler II",
+      "StarRC",
+      "PrimeTime",
+      "IC Validator"
+    ],
+    "services": [],
+    "applicable_industries": []
+  },
+  {
+    "id": "synopsys-solutions-15",
+    "name": "Electronics Digital Twin",
+    "description": "Start earlier, deliver reliably with higher quality, innovate throughout your product lifecycle.",
+    "features": [
+      "Reduce Development Time & Cost",
+      "Increasing Product Quality",
+      "Accelerate Innovation & Differentiation",
+      "Increasing User & Customer Satisfaction"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/eDT-main-newsroom-thumbnail?qlt=82&ts=1786391690726&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/electronics-digital-twin.html",
+    "solution_id": "electronics-digital-twin",
+    "industry": null,
+    "technology": "Electronics Digital Twin",
+    "summary": "A digital twin is a virtual representation of a physical product, system, or process synchronized with the in-service physical asset. Digital twin technologies enable advancement in design, lifecycle management and predictive maintenance of the physical asset. With the drive to AI-enabled, software-defined products, there is a need to extend the digital twin paradigm. An Electronics Digital Twin (eDT) is a virtual representation of an electronic system. eDTs enable engineers to “shift left” and accelerate design, verification, and software development throughout the product lifecycle.",
+    "engineering_scope": [
+      "Synopsys eDT Platform",
+      "Using eDT Platform for the Automotive Industry"
+    ],
+    "benefits": [
+      "Reduce Development Time & Cost: Achieve faster time to market by achieving milestones reliably and efficiently.",
+      "Increasing Product Quality: Reduce maintenance costs and recalls due to more efficient and continuous validation of over-the-air (OTA) updates.",
+      "Accelerate Innovation & Differentiation: Bring new features to market faster and continuously.",
+      "Increasing User & Customer Satisfaction: Accelerate deployment and growth with simplified administration and availably of eDT Labs."
+    ],
+    "workflow_elements": [
+      "Synopsys’ leading virtualization and AI technologies",
+      "System composition using the open-source SIL Kit by Vector and Synopsys",
+      "A broad set of pre-integrated ecosystem partner technologies",
+      "Comprehensive user management, analytics, and workflow creation",
+      "User interfaces, applications, and APIs to integrate with customer infrastructure",
+      "Flexible compute options in cloud-based environments",
+      "Early design evaluation",
+      "Early software development",
+      "Collaborative software development",
+      "Efficient system validation"
+    ],
+    "related_products": [
+      "Virtual Prototyping Solutions",
+      "Hardware-assisted Verification Solutions",
+      "SIL Kit",
+      "Ecosystem Partners"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "Automotive"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-16",
+    "name": "Energy-Efficient SoCs",
+    "description": "End-to-end solution for low power design, verification & IP from silicon to software.",
+    "features": [
+      "Achieve Optimal PPA, Faster",
+      "Detect Low Power Bugs Early",
+      "Accelerate Time-to-Market"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/verifying-energy-efficient-chips-866599918-1600x960?qlt=82&ts=1786391697587&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/energy-efficient.html",
+    "solution_id": "energy-efficient",
+    "industry": null,
+    "technology": "Energy-Efficient SoCs",
+    "summary": "Energy-efficient System-on-Chips (SoCs) have become a critical need in all major markets from battery-operated devices for mobile, wearables, IoT, aerospace, and automotive applications to wired applications for high-performance compute (HPC), artificial intelligence (AI), data centers, networking, and storage. Energy consumption of the chip, which affects battery-life, form-factor, cooling and heat-dissipation costs, power-performance tradeoffs, and ultimately the carbon footprint and fuel consumption of the end-products, drives many key design and business decisions. To achieve optimal energy efficiency, low power techniques must encompass every facet of the chip design and verification from silicon to software. Synopsys delivers an end-to-end solution for energy-efficient SoCs across design, verification and IP products.",
+    "engineering_scope": [
+      "Designing Energy-Efficient SoCs",
+      "Verifying Energy-Efficient SoCs",
+      "Maximizing Energy Efficiency"
+    ],
+    "benefits": [
+      "Achieve Optimal PPA, Faster: Design energy-efficient SoCs with Synopsys solutions for software-driven low power design",
+      "Detect Low Power Bugs Early: Detect low power bugs early and reduce re-spins with a comprehensive verification solution",
+      "Accelerate Time-to-Market: Leverage a broad portfolio of low power IP solutions to get your SoCs to market faster"
+    ],
+    "workflow_elements": [
+      "Design",
+      "Verify",
+      "Maximize"
+    ],
+    "related_products": [
+      "Synopsys IP for Low Power SoCs"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "Mobile",
+      "Wearables",
+      "IoT",
+      "Aerospace",
+      "Automotive",
+      "High-performance compute (HPC)",
+      "Artificial intelligence (AI)",
+      "Data centers",
+      "Networking",
+      "Storage"
+    ]
+  },
+  {
+    "id": "synopsys-solutions-17",
+    "name": "Multi-Die Design",
+    "description": "A comprehensive solution for fast heterogeneous integration.",
+    "features": [],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/multi-die-1600x900-light?qlt=82&ts=1786391704859&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/multi-die-design.html",
+    "solution_id": "multi-die-design",
+    "industry": null,
+    "technology": "Multi-Die Design",
+    "summary": "As a trusted partner, Synopsys is driving the industry transformation to multi-die designs with a comprehensive and scalable solution for fast heterogeneous integration. The solution, including EDA and IP products, enables early architecture exploration, rapid software development and system validation, efficient multi-die/advanced package co-design and optimization with multiphysics analysis, robust die-to-die and chip-to-chip connectivity, and improved manufacturing and reliability.",
+    "engineering_scope": [
+      "Early Architecture Exploration",
+      "Software Development, Verification and Validation",
+      "Design Implementation",
+      "Silicon IP",
+      "Manufacturing & Reliability"
+    ],
+    "benefits": [],
+    "workflow_elements": [
+      "Early Architecture Exploration",
+      "Software Development, Verification and Validation",
+      "Design Implementation",
+      "Silicon IP",
+      "Manufacturing & Reliability"
+    ],
+    "related_products": [
+      "Platform Architect",
+      "RedHawk-SC Electrothermal",
+      "3DIC Compiler",
+      "Virtualizer",
+      "HAPS",
+      "ZeBu",
+      "Interface Protocol Solutions",
+      "RedHawk-SC",
+      "HFSS-IC",
+      "UCIe IP",
+      "3DIO IP",
+      "HBM IP",
+      "3D-enabled IP",
+      "Silicon Lifecycle Management Family",
+      "PathFinder-SC",
+      "TestMAX"
+    ],
+    "services": [
+      "Technical support, training programs, documentation, and community forums"
+    ],
+    "applicable_industries": []
+  },
+  {
+    "id": "synopsys-solutions-18",
+    "name": "Multiphysics Fusion",
+    "description": "Multiphysics Fusion fuses EDA and multiphysics for faster PPA signoff.",
+    "features": [
+      "Signoff-accurate, in-design multiphysics closure (IR + thermal + timing)",
+      "Up to 85% fewer IR violations with timing safe, PPA-optimized fixes",
+      "Up to 20x faster IR closure, saving multiple weeks in schedule"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/multiphysics-fusion-homepage-mobile-banner?qlt=82&ts=1786391711030&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/multiphysics-fusion.html",
+    "solution_id": "multiphysics-fusion",
+    "industry": null,
+    "technology": "Multiphysics Fusion",
+    "summary": "As semiconductor designs push into advanced nodes, higher power densities, and complex multi-die designs, traditional single domain design approaches are no longer sufficient. Multiphysics Fusion™ integrates silicon design automation with high fidelity multiphysics analysis—spanning electrical, thermal, electromagnetic, and mechanical effects—to help engineering teams design with confidence at leading-edge complexity.",
+    "engineering_scope": [
+      "Multiphysics Fusion Timing Signoff",
+      "Multiphysics Fusion Design Closure",
+      "Multiphysics Fusion for Multi Die Design",
+      "Multiphysics Fusion for Analog"
+    ],
+    "benefits": [
+      "Signoff-accurate, in-design multiphysics closure (IR + thermal + timing)",
+      "Up to 85% fewer IR violations with timing safe, PPA-optimized fixes",
+      "Up to 20x faster IR closure, saving multiple weeks in schedule"
+    ],
+    "workflow_elements": [
+      "Accurate Timing Under Real Operating Conditions",
+      "Signoff-accurate Multiphysics Closure with PPA-optimized Convergence",
+      "Unified Analysis for 2D, 2.5D, and 3DIC Packaging",
+      "Multiphysics Accurate Analysis for RF and Analog and Mixed Signal Innovation"
+    ],
+    "related_products": [
+      "Synopsys PrimeClosure",
+      "RedHawk-SC Sigma",
+      "Synopsys 3DIC Compiler platform",
+      "Synopsys Custom Compiler",
+      "Synopsys VeloceRF Synthesis Tool",
+      "Ansys HFSS-IC"
+    ],
+    "services": [],
+    "applicable_industries": []
+  },
+  {
+    "id": "synopsys-solutions-19",
+    "name": "RISC-V",
+    "description": "Enabling a new era of innovation through open collaboration.",
+    "features": [
+      "Faster PPA Optimization",
+      "Accelerate Time-to-Market",
+      "Robust RISC‑V IP",
+      "Enabling Secure & Reliable Designs"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/risc-v-summit-2025-thumbnail?qlt=82&ts=1786463872542&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/risc-v.html",
+    "solution_id": "risc-v",
+    "industry": null,
+    "technology": "RISC-V",
+    "summary": "Synopsys is a premier member of RISC-V International and is a supporter of the growth and development of RISC-V, an open standard instruction set architecture (ISA) that is changing the processor landscape. Synopsys provides comprehensive, ready-to-use design, verification, and IP solutions that enable designers to harness the full potential of the flexible ISA in every RISC-V-based design.",
+    "engineering_scope": [
+      "Design, RTL Analysis & Optimization",
+      "Verification",
+      "Early Software Development",
+      "Cloud"
+    ],
+    "benefits": [
+      "Faster PPA Optimization",
+      "Accelerate Time-to-Market",
+      "Robust RISC‑V IP",
+      "Enabling Secure & Reliable Designs"
+    ],
+    "workflow_elements": [
+      "Design, RTL Analysis & Optimization",
+      "Verification",
+      "Early Software Development",
+      "Cloud"
+    ],
+    "related_products": [
+      "Synopsys Fusion Compiler",
+      "Synopsys RTL Architect",
+      "Synopsys Design Space Optimization (DSO.ai)",
+      "Synopsys Hardware-assisted Test Solutions",
+      "Synopsys VCS Simulation",
+      "Synopsys Verdi",
+      "Synopsys STING",
+      "Synopsys Virtual Prototyping",
+      "Synopsys VC Formal",
+      "Synopsys ImperasDV",
+      "ZeBu",
+      "Virtualizer",
+      "HAPS",
+      "Synopsys Cloud",
+      "Free Access to RISC-V Reference Design",
+      "Synopsys Cloud Verification SaaS Instance"
+    ],
+    "services": [],
+    "applicable_industries": []
+  },
+  {
+    "id": "synopsys-solutions-20",
+    "name": "RF Design",
+    "description": "Connecting people & things wirelessly,",
+    "features": [
+      "Achieve Superior RF Performance",
+      "Deliver Reliable RF Designs",
+      "Shorten Turn-Around Time"
+    ],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/radio-frequency-hero-969437892-1600x960?qlt=82&ts=1786391717109&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/rf-design.html",
+    "solution_id": "rf-design",
+    "industry": null,
+    "technology": "RF Design",
+    "summary": "Radio waves are all around us, all the time, from wireless phones and Wi-Fi connections, to satellite navigation signals guiding us to travel the Earth and Bluetooth devices to radar sensing of remote objects and stormy weather. Each of these applications thrive on Radio Frequency (RF) Integrated Circuits (IC). Today’s RFICs are complex chips by themselves and hyperconvergence is combining RF, analog, and digital logic into single devices. All these trends are making the RF IC design and verification more challenging. Synopsys solutions help you design RF ICs with a complete front-to-back flow from concept to verified layout ready for manufacturing, including Silicon IP for 5G SoCs.",
+    "engineering_scope": [
+      "Achieve Superior RF Performance",
+      "Design Reliable RF Products",
+      "Shorten Turn-Around-Time"
+    ],
+    "benefits": [
+      "Achieve Superior RF Performance: Advanced RF design, high-Q inductor synthesis, customizable RF transistors for top performance",
+      "Deliver Reliable RF Designs: Lifecycle reliability, aging, and in-design electromagnetic and electromigration analysis",
+      "Shorten Turn-Around Time: Faster Harmonic Balance (HB) simulation, faster layout and physical verification, and faster signoff"
+    ],
+    "workflow_elements": [
+      "Superior Performance",
+      "Reliable Design",
+      "Accelerate Turnaround"
+    ],
+    "related_products": [
+      "Custom Compiler",
+      "Ansys HFSS",
+      "IC Validator",
+      "PrimeSim",
+      "PrimeSim SPICE",
+      "StarRC"
+    ],
+    "services": [],
+    "applicable_industries": []
+  },
+  {
+    "id": "synopsys-solutions-21",
+    "name": "Silicon Lifecycle Management",
+    "description": "Actionable insights through silicon lifecycle monitoring & analytics.",
+    "features": [],
+    "price": null,
+    "image_url": "https://images.synopsys.com/is/image/synopsys/slm-hero-1600x960?qlt=82&ts=1786391725487&$responsive$&fit=constrain&dpr=off&wid=400",
+    "source_url": "https://www.synopsys.com/solutions/silicon-lifecycle-management.html",
+    "solution_id": "silicon-lifecycle-management",
+    "industry": null,
+    "technology": "Silicon Lifecycle Management",
+    "summary": "Synopsys integrated Silicon Lifecycle Management (SLM) family of products improves silicon health and operational metrics at every phase of the device lifecycle. Synopsys SLM family of products is built on a foundation of enriched in-chip observability, analytics and integrated automation. Monitors enable deep insights from silicon to system. Meaningful data is gathered at every opportunity for continuous analysis and actionable feedback.",
+    "engineering_scope": [
+      "In-Design: Monitor-Based Silicon Aware Optimization",
+      "In-Ramp: Product Ramp & Accurate Failure Analysis",
+      "In-Production",
+      "In-Field: Predictive Maintenance & Optimized Performance"
+    ],
+    "benefits": [],
+    "workflow_elements": [
+      "Gap-to-Target Analysis",
+      "Model to Hardware Correlation",
+      "Silicon Timing Failure RCA",
+      "Vmin Prediction",
+      "RAS Enablement"
+    ],
+    "related_products": [
+      "Environmental Monitors",
+      "Structural Monitors",
+      "Functional Monitors",
+      "Intelligent Data Extraction and Communication",
+      "Silicon.da",
+      "Monitor Analytics",
+      "Avalon",
+      "SysNav",
+      "Smart Action IP",
+      "PDK Assessment Tool"
+    ],
+    "services": [],
+    "applicable_industries": [
+      "Automotive"
+    ]
+  }
+]
