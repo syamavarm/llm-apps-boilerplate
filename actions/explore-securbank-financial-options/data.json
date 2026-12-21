@@ -1,0 +1,146 @@
+[
+  {
+    "id": "explore-financial-options-1",
+    "name": "Mortgage Loans",
+    "description": "Get a SecurBank new mortgage offer to buy the home you dream of. Tailor-made mortgage quote; home loans made personal.",
+    "features": [
+      "Tailor-Made Mortgage Quote",
+      "Home loans made personal"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_17ef831417d99c30cd6aebb7a279c8ac4dea83097.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/loans",
+    "category": "Loans",
+    "cta_label": "Get The Offer",
+    "cta_url": "https://www.securbankdemo.com/loans/form"
+  },
+  {
+    "id": "explore-financial-options-2",
+    "name": "SecurBank Credit Cards",
+    "description": "From cash back to travel perks, our credit cards offer low rates and big benefits. Apply today and start saving.",
+    "features": [
+      "Cash back",
+      "Travel perks",
+      "Low rates"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_1fbbd77cf30cc4c33ebb312eae92e0ac2df97295a.png?width=750&format=png&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/creditcards",
+    "category": "Credit Cards",
+    "cta_label": "Apply for a card today.",
+    "cta_url": "https://www.securbankdemo.com/creditcards/form"
+  },
+  {
+    "id": "explore-financial-options-3",
+    "name": "Build a Strong Foundation",
+    "description": "Our high-yield accounts offer great returns and special bonuses, ensuring your family's financial stability and growth.",
+    "features": [
+      "High-yield accounts",
+      "Special bonuses"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_19ff4d30e8cb30c1fbde806798196dabe4f7cb614.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/accounts",
+    "category": "Accounts",
+    "cta_label": "Learn More",
+    "cta_url": "https://www.securbankdemo.com/accounts"
+  },
+  {
+    "id": "explore-financial-options-4",
+    "name": "Customized Bank Account",
+    "description": "Save Your Money and Time with a customized bank account. Account types offered on the sign-up form: Saving, Investments, Credit Card.",
+    "features": [
+      "Saving",
+      "Investments",
+      "Credit Card"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_1f6cdaf8a153b05392da33224af495c6841186e70.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/accounts",
+    "category": "Accounts",
+    "cta_label": "Apply Now",
+    "cta_url": "https://www.securbankdemo.com/loans/form"
+  },
+  {
+    "id": "explore-financial-options-5",
+    "name": "Investment Account",
+    "description": "Invest today, secure tomorrow.",
+    "features": [
+      "Diversification: Spread risk across various assets.",
+      "Compounded Growth: Maximize returns over time.",
+      "Tax Benefits: Enjoy potential tax savings.",
+      "Liquidity: Easy access to funds when needed.",
+      "Professional Management: Expert portfolio guidance.",
+      "Retirement Planning: Secure your financial future."
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_10fae3dfa73b58b0b073189e6d27643a6a3cb309c.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/accounts",
+    "category": "Accounts",
+    "cta_label": "Start the Process",
+    "cta_url": null
+  },
+  {
+    "id": "explore-financial-options-6",
+    "name": "Vehicle Insurance",
+    "description": "Enjoy complete and hassle-free coverage.",
+    "features": [
+      "Zero Dep Coverage Available",
+      "Online Purchases & renewals at competitive rates",
+      "Cashless claim settlement",
+      "Avail 24x7 Roadside Assistance with your Car Insurance Policy"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_1c22d918cc754efc0484e5ba5bcffcfd21f31aeb3.jpeg?width=750&format=jpeg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/insurance",
+    "category": "Insurance",
+    "cta_label": "Start the Process",
+    "cta_url": "https://www.securbankdemo.com/insurance/form"
+  },
+  {
+    "id": "explore-financial-options-7",
+    "name": "Protect Your Health & Well-being",
+    "description": "Discover comprehensive coverage options tailored for you and your family.",
+    "features": [
+      "Our plans offer extensive benefits to ensure peace of mind.",
+      "Coverage includes medical expenses, accident protection, and more.",
+      "Enjoy access to a wide network of healthcare providers.",
+      "Get the support you need when it matters most."
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_19ff4d30e8cb30c1fbde806798196dabe4f7cb614.jpeg?width=750&format=jpeg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/insurance",
+    "category": "Insurance",
+    "cta_label": "Start Your Coverage Today",
+    "cta_url": null
+  },
+  {
+    "id": "explore-financial-options-8",
+    "name": "SecurBank Travel Card",
+    "description": "Pay back whenever you can.",
+    "features": [
+      "No Foreign Transaction Fee",
+      "Late Fee Waiver",
+      "No Penalty APR",
+      "Cash back in case of robbery"
+    ],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_1b47517053f0aa790ecd4813f52c50d95b1a52b2f.jpeg?width=750&format=jpeg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/insurance",
+    "category": "Insurance",
+    "cta_label": "Start the Process",
+    "cta_url": null
+  },
+  {
+    "id": "explore-financial-options-9",
+    "name": "Cost of living support",
+    "description": "Discover tools and tips to help you with the everyday cost of living",
+    "features": [],
+    "price": null,
+    "image_url": "https://www.securbankdemo.com/media_16ed05a0eb2f4bf548638db78d493a1d187412b34.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.securbankdemo.com/",
+    "category": "Support",
+    "cta_label": "Explore cost of living support",
+    "cta_url": null
+  }
+]
